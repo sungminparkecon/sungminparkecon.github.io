@@ -24,7 +24,10 @@ if (/^[\w.-]+\/[\w.-]+$/.test(repository)) {
     const link = document.getElementById('download-' + platform);
     link.href = base + '/' + encodeURIComponent(file);
     link.removeAttribute('aria-disabled');
-    link.textContent = label;
+    const bytes = config[platform + 'Bytes'];
+    const size = Number.isFinite(bytes) && bytes > 0
+      ? ' · ' + Math.round(bytes / 1000000) + ' MB' : '';
+    link.textContent = label + size;
   }
   const status = document.getElementById('download-status');
   status.textContent = 'Release notes and checksums: ';
