@@ -46,6 +46,6 @@ The requirements disclosure lists provisional hardware targets, not benchmark-ce
 
 Windows 10/11 is a proposed platform target, not a native validation claim. The bundled Python 3.13 supports these OS versions ([official documentation](https://docs.python.org/3.13/using/windows.html)); that dependency support does not validate the complete game. Linux acceleration needs supported X11/XWayland and hardware OpenGL; Tk fallback remains available. See `docs/DESKTOP_BUILDS.md` and `docs/GPU_MIGRATION.md` in the game repository for validation limits.
 
-Download buttons show rounded decimal MB (1 MB = 1,000,000 bytes), using the configured release’s inventory: v0.5.2 Windows 705,355,864 bytes and Linux 796,159,236 bytes. All three archives and adjacent SHA-256 files were checked against `release/release-0.5.2.json` before upload preparation.
+Download buttons show rounded decimal MB (1 MB = 1,000,000 bytes), using the configured release's inventory: v0.5.2 Windows 705,355,864 bytes and Linux 796,159,236 bytes. All three archives and adjacent SHA-256 files were checked against `release/release-0.5.2.json` before upload preparation.
 
 The third-party source download is 492,088,188 bytes (492 MB). It contains 75 exact Debian source versions with patches/build recipes and checksums, no Admiral game source. Linux ships game bytecode; bytecode can still be inspected or decompiled.
