@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Command Yi Sun-sin's fleet in Admiral, a single-player naval tactics game. Eight campaign battles, painted Korean art, and decisions that carry across the sea.">
+  <meta name="theme-color" content="#1c3432">
+  <meta property="og:title" content="Admiral — Command the sea">
+  <meta property="og:description" content="Turn-based naval tactics with Yi Sun-sin's fleet. Windows preview and Linux.">
+  <meta property="og:type" content="website">
+  <title>Admiral — Command the sea</title>
+  <link rel="icon" href="assets/icon.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="site-config.js" defer></script>
+  <script src="site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <a class="wordmark" href="#" aria-label="Admiral home">ADMIRAL <span lang="ko">제독</span></a>
+  <nav aria-label="Main navigation"><a href="#game">The game</a><a href="#screenshots">Screenshots</a><a class="nav-download" href="#download">Download</a></nav>
+</header>
+<main id="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <img class="hero-art" src="assets/title.webp" alt="A painted Joseon flagship with rows of oars and cannon, crossing a misty sea." width="1672" height="941" fetchpriority="high">
+    <div class="hero-copy"><p class="eyebrow">A naval tactics game by Sungmin Park</p><h1 id="hero-title">Command<br> the sea.</h1><p class="hero-subtitle">Keep your fleet alive.</p><p class="hero-description">Take the helm of Yi Sun-sin’s fleet.<br> Every broadside begins with a decision.</p><a class="button" href="#download">Explore Admiral</a></div>
+    <div class="hero-caption"><span>Turn-based · Single player · Hex tactics</span><span>In development · v0.4.5</span></div>
+  </section>
+  <section class="intro wrap" id="game">
+    <p class="eyebrow">The water is your battlefield</p>
+    <div class="intro-grid"><h2>A fleet is more<br> than its flagship.</h2><div><p class="lead">Find your firing angle. Watch the wind. Keep a way home.</p><p>Admiral is a game of deliberate naval combat. Your cannon reach farther, but the enemy closes fast. Bring a broadside to bear, keep the other bank ready, and decide when a weakened ship can risk boarding.</p><p>The battle ends. Its consequences don’t. Damage and losses follow your fleet through the campaign.</p></div></div>
+    <div class="pillars"><div><h3>Fight for position</h3><p>Plan routes through narrow channels. Use formations, anchoring and overlapping fields of fire.</p></div><div><h3>Protect your crews</h3><p>A disabled ship can be rescued or captured. Every surviving hull has a part in the next battle.</p></div><div><h3>Choose your voyage</h3><p>Follow the historical campaign, sail a seeded random campaign, or play a standalone Quick or Epic battle.</p></div></div>
+  </section>
+  <section class="gallery-section" id="screenshots">
+    <div class="wrap"><div class="section-heading"><div><p class="eyebrow">From the game</p><h2>A painted world.<br> A tactical sea.</h2></div><p>Actual English screenshots from the Linux build.<br> Select a scene, then open it at full size.</p></div>
+      <figure class="showcase"><a id="full-shot" href="assets/screenshots/05-okpo-battle-panels.png" target="_blank" rel="noopener" aria-label="Open the selected screenshot at full size"><img id="main-shot" src="assets/screenshots/05-okpo-battle-panels.webp" width="1920" height="1080" loading="lazy" alt="The Okpo battlefield with objectives and fleet panels open."></a><figcaption id="shot-caption">Okpo — keep your orders, fleet and objectives in view.</figcaption></figure>
+      <div class="thumbnails" aria-label="Choose a screenshot">
+        <button type="button" data-shot="05-okpo-battle-panels" aria-pressed="true" data-caption="Okpo — keep your orders, fleet and objectives in view."><img src="assets/screenshots/05-okpo-battle-panels.webp" alt="" loading="lazy"><span>Battle orders</span></button>
+        <button type="button" data-shot="02-okpo-story" aria-pressed="false" data-caption="The campaign unfolds through painted story cards and Korean-led dialogue."><img src="assets/screenshots/02-okpo-story.webp" alt="" loading="lazy"><span>The story</span></button>
+        <button type="button" data-shot="03-okpo-briefing" aria-pressed="false" data-caption="Study the chart and your objectives before the fleet sails."><img src="assets/screenshots/03-okpo-briefing.webp" alt="" loading="lazy"><span>The briefing</span></button>
+        <button type="button" data-shot="04-okpo-approach" aria-pressed="false" data-caption="Approach Okpo with the enemy still beyond sight."><img src="assets/screenshots/04-okpo-approach.webp" alt="" loading="lazy"><span>The approach</span></button>
+        <button type="button" data-shot="06-myeongnyang" aria-pressed="false" data-caption="Myeongnyang — hold the strait with a remnant fleet."><img src="assets/screenshots/06-myeongnyang.webp" alt="" loading="lazy"><span>The strait</span></button>
+        <button type="button" data-shot="07-random-campaign" aria-pressed="false" data-caption="Random Campaign — three seeded battles and a fleet that carries forward."><img src="assets/screenshots/07-random-campaign.webp" alt="" loading="lazy"><span>A new voyage</span></button>
+      </div><p class="gallery-status" id="gallery-status" role="status" aria-live="polite"></p>
+    </div>
+  </section>
+  <section class="campaign wrap">
+    <div><p class="eyebrow">The historical campaign</p><h2>From Okpo<br> to Noryang.</h2><p>Eight battles follow Yi’s campaigns across Korea’s southern coast. Meet each with a different shoreline, a different objective and the fleet you have kept afloat.</p></div>
+    <ol class="battles"><li>Okpo</li><li>Sacheon</li><li>Dangpo</li><li>Hansando</li><li>Busanpo</li><li>Danghangpo II</li><li>Myeongnyang</li><li>Noryang</li></ol>
+  </section>
+  <section class="download-section" id="download"><div class="wrap">
+    <p class="eyebrow">Set sail</p><div class="section-heading"><h2>Bring the fleet home.</h2><p>Version 0.4.5 · In development<br> English by default. Korean and Traditional Chinese available.</p></div>
+    <div class="downloads"><article><h3>Windows</h3><p>64-bit preview · ZIP archive</p><a class="button download-link" id="download-windows" aria-disabled="true">Windows download pending</a><p class="small">Extract the entire folder, then open <strong>Admiral.exe</strong>. This preview uses the Tk renderer.</p></article><article><h3>Linux</h3><p>64-bit x86-64 · Portable archive</p><a class="button download-link" id="download-linux" aria-disabled="true">Linux download pending</a><p class="small">Extract the archive, then run <strong>admiral</strong> inside the Admiral folder. The runtime is included.</p></article></div>
+    <p id="download-status" class="download-status" role="status">Download links will be available when this release is published.</p>
+    <p class="small">Windows packaging has been checked under Wine. Native Windows and physical Steam Deck testing remain in progress. A playable macOS build is not yet available.</p>
+  </div></section>
+  <section class="details wrap" id="install"><div><h2>Before you sail</h2><p>Mouse and keyboard or a controller. The game opens fullscreen; <strong>F11</strong> switches to a window. Minimum window size: 960 × 660.</p><p>Settings remembers your language. The opening guide explains movement, firing, boarding and your mission objectives.</p></div><div class="faq"><details><summary>What is included?</summary><p>Eight historical campaign battles, a three-battle Random Campaign, standalone Quick and Epic modes, painted story scenes and fifteen orchestral music tracks.</p></details><details><summary>Does it need an internet connection?</summary><p>The game runs locally. No account or online connection is required to play.</p></details><details><summary>How does it use history?</summary><p>This is a work of historical fiction. The battles, dialogue, maps, fleet sizes and rules are adapted for play.</p></details><details><summary>How was it made?</summary><p>Designed and directed by Sungmin Park. Art, music scores, text and code were produced with generative AI tools under the author’s direction and review. Music uses recorded orchestral instruments; sound effects use credited recordings. Nothing is generated while you play.</p></details><details><summary>What changed in 0.4.5?</summary><p>English is now the default for new players. Korean and Chinese fonts are bundled, including the corrected Korean font selection on Windows. Existing language settings are preserved.</p></details></div></section>
+</main>
+<footer class="wrap"><a class="wordmark" href="#">ADMIRAL <span lang="ko">제독</span></a><p>© 2026 Sungmin Park. All rights reserved.<br> Third-party licences are included with the game.</p></footer>
+</body>
+</html>
