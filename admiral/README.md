@@ -14,10 +14,11 @@ Do not place `.nojekyll` at the website root or change its Pages settings for th
 
 ## Publish the downloads
 
-Create a GitHub Release **in the website repository**, tagged `v0.5.1`. Attach:
+Create a GitHub Release **in the website repository**, tagged `v0.5.2`. Attach:
 
-- `admiral-0.5.1-windows-x86_64.zip` and its `.sha256` file, from the game's `dist/` directory.
-- `admiral-steam-deck.tar.gz` and its `.sha256` file, also from `dist/`.
+- `admiral-0.5.2-windows-x86_64.zip` and its `.sha256` file, from the game's `dist/` directory.
+- `admiral-0.5.2-linux-x86_64.tar.gz` and its `.sha256` file, also from `dist/`.
+- `admiral-0.5.2-linux-third-party-sources.tar.gz` and its `.sha256` file, also from `dist/`. This matching source archive must accompany the Linux download.
 
 Keep those large archives out of the website's Git history. `site-config.js` explicitly selects the personal website repository for download links; `/admiral/` is a folder, not a repository. Publish the Release before sharing the page; the site does not query GitHub to verify that the files are present.
 
@@ -25,7 +26,7 @@ For a custom domain, set `repository` in `site-config.js` to `YOUR-USERNAME/YOUR
 
 Local previews use the same configured release links. The preparation tools do not upload releases.
 
-The macOS build kit is source/build material, not a playable Mac download, so it is not offered on this site. Windows is labeled preview; physical Deck testing remains pending. Complete the distribution review and platform checks recorded in the game repository's `release/itch/README.md` before public distribution.
+The macOS build kit is source/build material, not a playable Mac download, so it is not offered on this site. Windows is labeled preview; physical Deck testing remains pending. The repackaging review is recorded in `release/steam/DISTRIBUTION_REVIEW.md`. Publish the matching third-party source archive with the Linux binary. Platform hardware checks remain as described in `release/itch/README.md`.
 
 ## Preview and edit
 
@@ -41,8 +42,10 @@ No webpage publication, DNS changes, repository creation or game uploads were pe
 
 ## Requirements evidence
 
-The requirements disclosure lists provisional hardware targets, not benchmark-certified minimums: dual-core/4 GB RAM minimum and modern quad-core/8 GB recommended. Low-end CPU/RAM validation remains outstanding. The 960×660 usable-area minimum is enforced by the game; 1080p is a presentation recommendation. Four GB of free storage allows download/extraction headroom: the current portable Linux archive extracts to approximately 1.09 GiB, and the Windows v0.5.1 ZIP to approximately 0.72 GiB. SSD use is a loading-time recommendation.
+The requirements disclosure lists provisional hardware targets, not benchmark-certified minimums: dual-core/4 GB RAM minimum and modern quad-core/8 GB recommended. Low-end CPU/RAM validation remains outstanding. The 960×660 usable-area minimum is enforced by the game; 1080p is a presentation recommendation. Four GB of free storage allows download/extraction headroom: the current portable Linux archive extracts to approximately 0.95 GiB, and the Windows v0.5.2 ZIP to approximately 0.72 GiB. SSD use is a loading-time recommendation.
 
 Windows 10/11 is a proposed platform target, not a native validation claim. The bundled Python 3.13 supports these OS versions ([official documentation](https://docs.python.org/3.13/using/windows.html)); that dependency support does not validate the complete game. Linux acceleration needs supported X11/XWayland and hardware OpenGL; Tk fallback remains available. See `docs/DESKTOP_BUILDS.md` and `docs/GPU_MIGRATION.md` in the game repository for validation limits.
 
-Download buttons show rounded decimal MB (1 MB = 1,000,000 bytes), using the configured release’s inventory: v0.5.1 Windows 705,345,045 bytes and Linux 906,361,881 bytes. Both archives and adjacent SHA-256 files were checked against `release/release-0.5.1.json` before upload preparation.
+Download buttons show rounded decimal MB (1 MB = 1,000,000 bytes), using the configured release’s inventory: v0.5.2 Windows 705,355,864 bytes and Linux 796,159,236 bytes. All three archives and adjacent SHA-256 files were checked against `release/release-0.5.2.json` before upload preparation.
+
+The third-party source download is 492,088,188 bytes (492 MB). It contains 75 exact Debian source versions with patches/build recipes and checksums, no Admiral game source. Linux ships game bytecode; bytecode can still be inspected or decompiled.

@@ -19,7 +19,7 @@ if (!repository && location.hostname.endsWith('.github.io')) {
 }
 if (/^[\w.-]+\/[\w.-]+$/.test(repository)) {
   const base = 'https://github.com/' + repository + '/releases/download/' + encodeURIComponent(config.releaseTag);
-  for (const [platform, label, file] of [['windows', 'Download for Windows', config.windowsFile], ['linux', 'Download for Linux', config.linuxFile]]) {
+  for (const [platform, label, file] of [['windows', 'Download for Windows', config.windowsFile], ['linux', 'Download for Linux', config.linuxFile], ['sources', 'Third-party library sources', config.sourcesFile]]) {
     if (!file) continue;
     const link = document.getElementById('download-' + platform);
     link.href = base + '/' + encodeURIComponent(file);
