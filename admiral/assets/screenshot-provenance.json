@@ -1,0 +1,57 @@
+{
+  "version": "0.7.0",
+  "method": "Unretouched 1920x1080 native Linux GPU captures; WebP copies are compressed. Okpo scenes use normal campaign play. Myeongnyang is a developer-staged promotional formation with normal fog; see its individual record. No player saves used.",
+  "script": "tools/capture_website_screenshots.py",
+  "files": [
+    {
+      "name": "myeongnyang-promotional-diagonal",
+      "version": "0.7.0",
+      "scenario": "myeongnyang",
+      "turn": 1,
+      "zoom": 1.15,
+      "camera": [
+        12.078317447882664,
+        14.124756890712224
+      ],
+      "renderer": "{'renderer': 'opengl', 'flags': 10, 'video_driver': 'x11', 'max_texture_size': [16384, 16384], 'vsync': False, 'device': 'AMD Radeon 890M Graphics (radeonsi, strix1, ACO, DRM 3.64, 6.18.65-1-lts)', 'vendor': 'AMD'}",
+      "sha256": "2d78809bb9b33790d95a608358e5b4f2b55f47f6895ed20f91f9ad01ff0aaea8",
+      "file": "myeongnyang-0.7.0.png",
+      "capture_source": "build/myeongnyang-promotional-diagonal/turn-1-zoom-1.15.png",
+      "webp_sha256": "cea5f781cc3d589e6c52156330b3ec33435f564eea59d3ef5ec2b3fa141303be",
+      "script": "tools/stage_myeongnyang_screenshot.py --capture",
+      "staging": "Validated Dev-only scenario: original geography and 7/70 fleet, ship stats, ranks and classes preserved; positions, headings and enemy readiness staged. Six Joseon ships form a southwest-to-northeast diagonal facing southeast, with Yi ahead of the center. Twenty-one Japanese ships visible under normal fog, irregularly spaced and heading northwest. Not a normal campaign opening or historical formation claim."
+    },
+    {
+      "name": "05-okpo-battle-panels",
+      "version": "0.7.0",
+      "scenario": "fleet",
+      "turn": 5,
+      "zoom": 0.95,
+      "camera": [
+        7.454454454454453,
+        4.582105653138035
+      ],
+      "renderer": "{'renderer': 'opengl', 'flags': 10, 'video_driver': 'x11', 'max_texture_size': [16384, 16384], 'vsync': False, 'device': 'AMD Radeon 890M Graphics (radeonsi, strix1, ACO, DRM 3.64, 6.18.65-1-lts)', 'vendor': 'AMD'}",
+      "sha256": "602664f6c723f5a807afd2ac384d612f05059f2400929cf25f31b10c70cec4e4",
+      "file": "okpo-0.7.0.png",
+      "capture_source": "build/website-shots-0.7.0/05-okpo-battle-panels.png",
+      "webp_sha256": "536bd9cb7295e2ebb90ee48a1f8f13d0ed6e4bbea5ebaf04660cdfaa2cf989c1"
+    },
+    {
+      "name": "02-okpo-story",
+      "version": "0.7.0",
+      "scenario": "fleet",
+      "turn": 1,
+      "zoom": 1,
+      "camera": [
+        15.5,
+        7.381867883940614
+      ],
+      "renderer": "{'renderer': 'opengl', 'flags': 10, 'video_driver': 'x11', 'max_texture_size': [16384, 16384], 'vsync': False, 'device': 'AMD Radeon 890M Graphics (radeonsi, strix1, ACO, DRM 3.64, 6.18.65-1-lts)', 'vendor': 'AMD'}",
+      "sha256": "b303583fa28c6f17a39fb2892e8fca23295d114221dd274f8aef24366abacdb8",
+      "file": "story-0.7.0.png",
+      "capture_source": "build/website-shots-0.7.0/02-okpo-story.png",
+      "webp_sha256": "86bf30b7201916ac3349f313eb0f42f770d65d0192e54c17249633d516303cb3"
+    }
+  ]
+}

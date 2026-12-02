@@ -12,6 +12,11 @@ p+p{margin-top:18px}
 .wrap{width:min(100% - 48px,920px);margin-inline:auto}
 .skip{position:absolute;left:16px;top:-100px;padding:10px;background:#fff;z-index:10}.skip:focus{top:10px}
 .masthead{display:flex;justify-content:space-between;align-items:center;padding-block:30px;font-size:14px}
+.masthead{flex-wrap:wrap;gap:16px}
+.header-links,.languages{display:flex;align-items:center;flex-wrap:wrap;gap:16px}
+.header-links{column-gap:24px}
+.languages a[aria-current=page]{font-weight:700;text-decoration-thickness:2px}
+html:lang(ko) body{word-break:keep-all;overflow-wrap:break-word}
 .wordmark{text-decoration:none;font-size:24px;letter-spacing:.1em}.wordmark span{font-size:18px;margin-left:8px;color:#86614c}
 .intro{padding-top:54px}.eyebrow{font-size:13px;color:#78604d;margin-bottom:22px}
 .lead{font-size:20px;line-height:1.65;margin-top:30px;max-width:690px}.intro>p:not(.eyebrow):not(.lead){max-width:690px;color:#526057}

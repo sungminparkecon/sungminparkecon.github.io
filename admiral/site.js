@@ -11,6 +11,10 @@ thumbs.forEach(button => button.addEventListener('click', () => {
   thumbs.forEach(other => other.setAttribute('aria-pressed', String(other === button)));
 }));
 const config = window.ADMIRAL_SITE || {};
+const korean = document.documentElement.lang === 'ko';
+const labels = korean
+  ? ['Windows용 다운로드', 'Linux용 다운로드', '외부 라이브러리 소스 코드']
+  : ['Download for Windows', 'Download for Linux', 'Third-party library sources'];
 let repository = config.repository || '';
 if (!repository && location.hostname.endsWith('.github.io')) {
   const owner = location.hostname.slice(0, -10);
@@ -19,7 +23,7 @@ if (!repository && location.hostname.endsWith('.github.io')) {
 }
 if (/^[\w.-]+\/[\w.-]+$/.test(repository)) {
   const base = 'https://github.com/' + repository + '/releases/download/' + encodeURIComponent(config.releaseTag);
-  for (const [platform, label, file] of [['windows', 'Download for Windows', config.windowsFile], ['linux', 'Download for Linux', config.linuxFile], ['sources', 'Third-party library sources', config.sourcesFile]]) {
+  for (const [platform, label, file] of [['windows', labels[0], config.windowsFile], ['linux', labels[1], config.linuxFile], ['sources', labels[2], config.sourcesFile]]) {
     if (!file) continue;
     const link = document.getElementById('download-' + platform);
     link.href = base + '/' + encodeURIComponent(file);
@@ -30,7 +34,7 @@ if (/^[\w.-]+\/[\w.-]+$/.test(repository)) {
     link.textContent = label + size;
   }
   const status = document.getElementById('download-status');
-  status.textContent = 'Release notes and checksums: ';
+  status.textContent = korean ? '업데이트 내역 및 체크섬: ' : 'Release notes and checksums: ';
   const release = document.createElement('a');
   release.href = 'https://github.com/' + repository + '/releases/tag/' + encodeURIComponent(config.releaseTag);
   release.textContent = config.releaseTag;
