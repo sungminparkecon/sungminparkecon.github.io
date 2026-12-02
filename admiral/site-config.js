@@ -1,6 +1,6 @@
 // Admiral lives in /admiral/ inside the existing personal website repository.
 // Set this explicitly: a subfolder is not a separate GitHub repository.
-// Upload all three archives and their checksums as assets of a GitHub Release tagged v0.5.2.
+// Published v0.5.2 release: all six assets verified against local SHA-256 records.
 window.ADMIRAL_SITE = {
   repository: "sungminparkecon/sungminparkecon.github.io",
   releaseTag: "v0.5.2",

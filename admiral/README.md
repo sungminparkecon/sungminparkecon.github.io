@@ -12,15 +12,15 @@ Copy **the contents of this folder** into the repository's `admiral/` directory,
 
 Do not place `.nojekyll` at the website root or change its Pages settings for this subpage. The copy inside `admiral/` is harmless. The game source repository stays separate.
 
-## Publish the downloads
+## Published downloads
 
-Create a GitHub Release **in the website repository**, tagged `v0.5.2`. Attach:
+The public preview [v0.5.2](https://github.com/sungminparkecon/sungminparkecon.github.io/releases/tag/v0.5.2) is published. All six uploaded asset sizes and GitHub SHA-256 digests were verified against the local release files on 2026-12-02:
 
 - `admiral-0.5.2-windows-x86_64.zip` and its `.sha256` file, from the game's `dist/` directory.
 - `admiral-0.5.2-linux-x86_64.tar.gz` and its `.sha256` file, also from `dist/`.
 - `admiral-0.5.2-linux-third-party-sources.tar.gz` and its `.sha256` file, also from `dist/`. This matching source archive must accompany the Linux download.
 
-Keep those large archives out of the website's Git history. `site-config.js` explicitly selects the personal website repository for download links; `/admiral/` is a folder, not a repository. Publish the Release before sharing the page; the site does not query GitHub to verify that the files are present.
+Keep those large archives out of the website's Git history. `site-config.js` explicitly selects the personal website repository for download links; `/admiral/` is a folder, not a repository. The page links directly to the verified assets; it does not query GitHub at runtime.
 
 For a custom domain, set `repository` in `site-config.js` to `YOUR-USERNAME/YOUR-WEBSITE-REPOSITORY`. You can also set it explicitly before deployment. Update `releaseTag`, filenames and compressed archive sizes (`windowsBytes` / `linuxBytes`) for future versions, along with the displayed version and release notes in `index.html`.
 
@@ -32,11 +32,11 @@ The macOS build kit is source/build material, not a playable Mac download, so it
 
 Open `index.html` directly, or run `python3 -m http.server 8000 --directory release/website` from the game repository and visit `http://localhost:8000`. Edit copy in `index.html`, appearance in `style.css`, and release settings in `site-config.js`.
 
-The gallery works with mouse, touch and keyboard. Each full-size screenshot opens separately. The minimal page introduces Admiral as a passion project, shows three selectable screenshots, and offers downloads. Computer requirements and installation/project notes use native HTML disclosure controls. With JavaScript disabled, the initial screenshot, content and installation notes remain readable; automatic download URLs and gallery selection require JavaScript.
+The gallery works with mouse, touch and keyboard. Each full-size screenshot opens separately. The minimal page introduces Admiral as a passion project, shows three selectable screenshots, and offers downloads. Computer requirements and installation/project notes use native HTML disclosure controls. With JavaScript disabled, the initial screenshot, content, installation notes and all three download links remain available. Gallery selection requires JavaScript.
 
 Website artwork is from the approved game title painting. Screenshots are actual English Linux GPU captures, staged with game rules. The included Nanum Myeongjo font retains its SIL Open Font License in `assets/Nanum-OFL.txt`.
 
-No webpage publication, DNS changes, repository creation or game uploads were performed.
+The user published the release. This update verifies its public assets and prepares the website files; the user handles the website push. No DNS changes or repository creation were performed.
 
 © 2026 Sungmin Park. All rights reserved, except the font's separately licensed terms.
 
