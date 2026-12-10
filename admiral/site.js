@@ -13,8 +13,8 @@ thumbs.forEach(button => button.addEventListener('click', () => {
 const config = window.ADMIRAL_SITE || {};
 const korean = document.documentElement.lang === 'ko';
 const labels = korean
-  ? ['Windows용 다운로드', 'Linux용 다운로드', '외부 라이브러리 소스 코드']
-  : ['Download for Windows', 'Download for Linux', 'Third-party library sources'];
+  ? ['Windows 체험판', 'Linux 체험판', '외부 라이브러리 소스 코드']
+  : ['Windows preview', 'Linux preview', 'Third-party library sources'];
 let repository = config.repository || '';
 if (!repository && location.hostname.endsWith('.github.io')) {
   const owner = location.hostname.slice(0, -10);
@@ -22,16 +22,18 @@ if (!repository && location.hostname.endsWith('.github.io')) {
   repository = owner + '/' + (project && project !== 'index.html' ? project : owner + '.github.io');
 }
 if (/^[\w.-]+\/[\w.-]+$/.test(repository)) {
-  const base = 'https://github.com/' + repository + '/releases/download/' + encodeURIComponent(config.releaseTag);
+  const releases = 'https://github.com/' + repository + '/releases/download/';
   for (const [platform, label, file] of [['windows', labels[0], config.windowsFile], ['linux', labels[1], config.linuxFile], ['sources', labels[2], config.sourcesFile]]) {
     if (!file) continue;
     const link = document.getElementById('download-' + platform);
-    link.href = base + '/' + encodeURIComponent(file);
+    const tag = config[platform + 'Tag'] || config.releaseTag;
+    link.href = releases + encodeURIComponent(tag) + '/' + encodeURIComponent(file);
     link.removeAttribute('aria-disabled');
     const bytes = config[platform + 'Bytes'];
     const size = Number.isFinite(bytes) && bytes > 0
       ? ' · ' + Math.round(bytes / 1000000) + ' MB' : '';
-    link.textContent = label + size;
+    const version = config[platform + 'Version'];
+    link.textContent = label + (version ? ' v' + version : '') + size;
   }
   const status = document.getElementById('download-status');
   status.textContent = korean ? '업데이트 내역 및 체크섬: ' : 'Release notes and checksums: ';
