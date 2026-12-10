@@ -19,7 +19,7 @@ recorded separately in the project handoff.
 4. Copy this directory's contents into the personal-site repository's `admiral/`
    folder, preserving its root homepage and other files. Review, commit and push
    that folder when authorized. Do not change Pages settings or root `.nojekyll`.
-5. Verify the deployed English/Korean HTML, download links, gallery and hashes.
+5. Verify the deployed all four localized HTML pages, download links, gallery and hashes.
 
 Target: https://sungminparkecon.github.io/admiral/index.html
 Local deployment checkout: `/home/sungmin/Dropbox/sungminparkecon.github.io/admiral/`.
@@ -42,7 +42,7 @@ release inventory. Mac Apple Silicon is 716,744,777 bytes (717 MB), and Intel is
 
 ## Screenshots and copy
 
-English is the default; `ko.html` is an explicit language choice. Keep metadata,
+English is the default. `ko.html`, `zh-Hant.html` and `ja.html` provide Korean, Traditional Chinese and Japanese. All four pages link to each other and declare their language alternatives. Keep metadata,
 accessibility text, captions and dynamic labels synchronized. No external fonts,
 analytics, cookies or runtime GitHub queries are used.
 

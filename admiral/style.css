@@ -43,3 +43,8 @@ footer{border-top:1px solid #d2d4c8;padding-block:24px 36px;font-size:12px;color
 .download-link{gap:10px}
 .platform-icon{width:20px;height:20px;flex:0 0 20px;filter:brightness(0) invert(1)}
 .download-label{min-width:0}
+
+html:lang(zh-Hant) h1,html:lang(zh-Hant) h2,html:lang(zh-Hant) .wordmark span{font-family:'Noto Serif CJK TC','Noto Serif TC','Songti TC',PMingLiU,serif}
+html:lang(ja) h1,html:lang(ja) h2,html:lang(ja) .wordmark span{font-family:'Noto Serif CJK JP','Noto Serif JP','Yu Mincho','Hiragino Mincho ProN',serif}
+html:lang(zh-Hant) h1,html:lang(ja) h1{letter-spacing:0;line-height:1.4}
+html:lang(zh-Hant) h1 br,html:lang(ja) h1 br{display:initial}
