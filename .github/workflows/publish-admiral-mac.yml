@@ -1,0 +1,64 @@
+name: Publish verified Admiral Mac previews
+on:
+  workflow_dispatch:
+    inputs:
+      arm_url:
+        description: Temporary download URL for the verified Apple Silicon artifact
+        required: true
+        type: string
+      intel_url:
+        description: Temporary download URL for the verified Intel artifact
+        required: true
+        type: string
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Download approved packages and verify SHA-256
+        shell: python
+        env:
+          ARM_URL: ${{ inputs.arm_url }}
+          INTEL_URL: ${{ inputs.intel_url }}
+        run: |
+          import concurrent.futures, hashlib, os, pathlib, shutil, urllib.request, zipfile
+          root = pathlib.Path(os.environ['RUNNER_TEMP']) / 'admiral-mac'
+          root.mkdir()
+          def download(item):
+              arch, key, digest = item
+              url = os.environ[key]
+              print('::add-mask::' + url, flush=True)
+              outer = root / (arch + '-artifact.zip')
+              with urllib.request.urlopen(url, timeout=120) as response, outer.open('wb') as output:
+                  shutil.copyfileobj(response, output)
+              filename = 'admiral-0.9.3-macos-' + arch + '.zip'
+              with zipfile.ZipFile(outer) as archive:
+                  matches = [n for n in archive.namelist() if pathlib.PurePosixPath(n).name == filename]
+                  assert len(matches) == 1
+                  with archive.open(matches[0]) as source, (root / filename).open('wb') as output:
+                      shutil.copyfileobj(source, output)
+              actual = hashlib.file_digest((root / filename).open('rb'), 'sha256').hexdigest()
+              assert actual == digest, (arch, actual)
+              (root / (filename + '.sha256')).write_text(digest + '  ' + filename + '\n')
+              print('Verified ' + filename, flush=True)
+          items = [('arm64', 'ARM_URL', 'cba13252c166eeeb9cbfa50759ab5603fdb47597bc09bbb92303a07291ddb6ac'),
+                   ('x86_64', 'INTEL_URL', '7a2395eeef892794467376b325c8eb35b77c3fc574b2764371e22e347b7dc2f0')]
+          with concurrent.futures.ThreadPoolExecutor(max_workers=2) as pool:
+              list(pool.map(download, items))
+      - name: Add verified Mac downloads to public preview
+        shell: python
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASE_REPOSITORY: ${{ github.repository }}
+        run: |
+          import json, os, pathlib, subprocess
+          repo = os.environ['RELEASE_REPOSITORY']
+          assert repo == 'sungminparkecon/sungminparkecon.github.io'
+          release = json.loads(subprocess.check_output(['gh','release','view','v0.9.3','--repo',repo,'--json','isDraft,isPrerelease'], text=True))
+          assert release == {'isDraft': False, 'isPrerelease': True}, release
+          root = pathlib.Path(os.environ['RUNNER_TEMP']) / 'admiral-mac'
+          files = sorted(str(p) for p in root.glob('admiral-0.9.3-macos-*'))
+          assert len(files) == 4
+          subprocess.run(['gh','release','upload','v0.9.3','--repo',repo,*files], check=True)
