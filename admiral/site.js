@@ -33,7 +33,8 @@ if (/^[\w.-]+\/[\w.-]+$/.test(repository)) {
     const size = Number.isFinite(bytes) && bytes > 0
       ? ' · ' + Math.round(bytes / 1000000) + ' MB' : '';
     const version = config[platform + 'Version'];
-    link.textContent = label + (version ? ' v' + version : '') + size;
+    const labelNode = link.querySelector('.download-label') || link;
+    labelNode.textContent = label + (version ? ' v' + version : '') + size;
   }
   const status = document.getElementById('download-status');
   status.textContent = korean ? '업데이트 내역 및 체크섬: ' : 'Release notes and checksums: ';

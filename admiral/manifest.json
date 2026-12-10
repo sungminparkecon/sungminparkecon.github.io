@@ -2,10 +2,16 @@
   "version": "0.9.3",
   "files": {
     ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "README.md": "3ca6137b32e49cd5f0528efb75b9283bbaf9b0240d24d23983c0b9fac9630c00",
+    "README.md": "d3e4fba792212f8070797e15bbbb970bd5e27f599bc57582bd6cd9ba200a958f",
     "assets/Nanum-OFL.txt": "8eb1c1019fe7fe6d0b6e7d7bbbba1d9cbdd969d8c5f26455708f6cfb8a77284c",
     "assets/NanumMyeongjo-Regular.ttf": "7ed9e8653a8ed04285d51dc343ffea6eb3d9c73afc27383ea8929ee4ffd03205",
     "assets/icon.png": "67ad7f70b3e0ecebdc68672e3ba3535e5b4f5cbeffe18946e14e996f4ddcdbf9",
+    "assets/platforms/DISCLAIMER.md": "45c923583e871b269370fc0a1becc1d9354c5e1687d3a2207b9db4cbf1076df6",
+    "assets/platforms/LICENSE.md": "4674b210d8a1a0926e070843950aef43367cf44dcac86081c25540e03c089e58",
+    "assets/platforms/apple.svg": "2a1509dccd25e6d2bc7a11a8e52941077e1a48555e192ce638699b9f083c2a7c",
+    "assets/platforms/linux.svg": "7e55f2779ae11a83c9dad2d0414a65d8ca7867d0716ce58bfe41ed299ae1447f",
+    "assets/platforms/sources.json": "0f1ecfb3d3fe5c6bd19cce8190b6c4f72fbf45601950e7e5665f756fa8477ad5",
+    "assets/platforms/windows.svg": "474ee3ca7e8a4cf7cd4d5073f0a88829e414c280551dfa612a74db5f37af5c5e",
     "assets/screenshot-provenance.json": "ed9b3a89d6bbc636dc1b1558ded3fd6c7aad77f9f4b46dec496f7b6048c46b8c",
     "assets/screenshots/myeongnyang-0.7.0.png": "2d78809bb9b33790d95a608358e5b4f2b55f47f6895ed20f91f9ad01ff0aaea8",
     "assets/screenshots/myeongnyang-0.7.0.webp": "cea5f781cc3d589e6c52156330b3ec33435f564eea59d3ef5ec2b3fa141303be",
@@ -20,11 +26,11 @@
     "assets/screenshots/story-0.9.3.png": "b303583fa28c6f17a39fb2892e8fca23295d114221dd274f8aef24366abacdb8",
     "assets/screenshots/story-0.9.3.webp": "9e327d4e5417c1645270400e10a4e10abae6a00811f646b015aed2a14b7334c4",
     "assets/title.webp": "5e4e089bc358a4f9871f3a17c77eddfc98a486102a27fc99da0c86adfbfbc338",
-    "index.html": "f4a65cf73f2043bbee49b9be6f365ce575e5dfe81ad8b754caf9e4d7cdac64ad",
-    "ko.html": "6b792ee5b333f1797c473ab9d17b437b8bf8521c07dd708f1284ca6355b8977e",
+    "index.html": "58aab609d5cbe1d01114a86d32da6eb1e3cca0afe205a86a997ffa8d7dd0f106",
+    "ko.html": "4c5165c30fe64cdf73de555ed123999088ab62970989e3fdcbdca3a75362234b",
     "site-config.js": "b547f08926780a7efa9567fcd720e0c967af8552a555c81abbfa64209f64ee78",
-    "site.js": "380aac327b5a6c6d21cd6e34a9928cf22d172b5094d3591c469a58cd9829aafe",
-    "style.css": "03e350d37d5ebf1ee9d0461cef74635c28f352292fa53f0c1d4734092824abbe"
+    "site.js": "f0abc672a55438badd123bfba00a8b5b8abe5858f8eb8e74433cfe525964b2c0",
+    "style.css": "a60ac978ee82bec908be859a69a41d4d0e2136cb520b6a58ea34566334538b23"
   },
   "scope": "Static website and public-facing media only; no game sources or binary archives."
 }

@@ -39,3 +39,7 @@ footer{border-top:1px solid #d2d4c8;padding-block:24px 36px;font-size:12px;color
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
 .requirements table{width:100%;border-collapse:collapse;table-layout:fixed;margin-top:20px;font-size:14px;line-height:1.6;text-align:left}.requirements th,.requirements td{padding:12px 14px 12px 0;border-bottom:1px solid #d2d4c8;vertical-align:top;overflow-wrap:break-word}.requirements th{font-weight:600;color:#253c35}.requirements th:first-child{width:24%}@media(max-width:600px){.requirements table{font-size:12px}.requirements th,.requirements td{padding-right:8px}.requirements th:first-child{width:26%}}
+
+.download-link{gap:10px}
+.platform-icon{width:20px;height:20px;flex:0 0 20px;filter:brightness(0) invert(1)}
+.download-label{min-width:0}

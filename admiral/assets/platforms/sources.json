@@ -1,0 +1,26 @@
+{
+  "source": "Simple Icons 11.15.0",
+  "purpose": "Functional platform identifiers on website download links",
+  "files": {
+    "windows.svg": {
+      "url": "https://raw.githubusercontent.com/simple-icons/simple-icons/11.15.0/icons/windows11.svg",
+      "sha256": "474ee3ca7e8a4cf7cd4d5073f0a88829e414c280551dfa612a74db5f37af5c5e"
+    },
+    "linux.svg": {
+      "url": "https://raw.githubusercontent.com/simple-icons/simple-icons/11.15.0/icons/linux.svg",
+      "sha256": "7e55f2779ae11a83c9dad2d0414a65d8ca7867d0716ce58bfe41ed299ae1447f"
+    },
+    "apple.svg": {
+      "url": "https://raw.githubusercontent.com/simple-icons/simple-icons/11.15.0/icons/apple.svg",
+      "sha256": "2a1509dccd25e6d2bc7a11a8e52941077e1a48555e192ce638699b9f083c2a7c"
+    },
+    "LICENSE.md": {
+      "url": "https://raw.githubusercontent.com/simple-icons/simple-icons/11.15.0/LICENSE.md",
+      "sha256": "4674b210d8a1a0926e070843950aef43367cf44dcac86081c25540e03c089e58"
+    },
+    "DISCLAIMER.md": {
+      "url": "https://raw.githubusercontent.com/simple-icons/simple-icons/11.15.0/DISCLAIMER.md",
+      "sha256": "45c923583e871b269370fc0a1becc1d9354c5e1687d3a2207b9db4cbf1076df6"
+    }
+  }
+}

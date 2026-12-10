@@ -70,3 +70,7 @@ ordinary punctuation or write the relationship explicitly. Screenshot captions
 describe the scene; technical capture details belong in provenance records.
 The Myeongnyang caption begins “Battle of Myeongnyang. Yi leads”. Keep the initial
 caption, gallery selection text and both languages synchronized.
+
+## Platform icons
+
+The download buttons use locally hosted Windows, Linux and Apple icons from Simple Icons 11.15.0. Sources, original SVG hashes, license and disclaimer are in `assets/platforms/`. They identify the downloads and are hidden from screen readers because the adjacent labels already name each platform. Both static HTML and JavaScript retain the icons.
