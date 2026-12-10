@@ -46,10 +46,12 @@
   </section>
   <section class="download-section" id="download" aria-labelledby="download-title">
     <h2 id="download-title">Play Admiral</h2>
-    <p>Public preview · Linux v0.9.3 · Windows v0.9.3<br>Single player. English, Korean, Traditional Chinese and Japanese.</p>
+    <p>Public preview · Linux · Windows · macOS · v0.9.3<br>Single player. English, Korean, Traditional Chinese and Japanese.</p>
     <div class="downloads">
       <a class="button download-link" id="download-windows" href="https://github.com/sungminparkecon/sungminparkecon.github.io/releases/download/v0.9.3/admiral-0.9.3-windows-x86_64.zip">Windows preview v0.9.3 · 717 MB</a>
       <a class="button download-link" id="download-linux" href="https://github.com/sungminparkecon/sungminparkecon.github.io/releases/download/v0.9.3/admiral-0.9.3-linux-x86_64.tar.gz">Linux preview v0.9.3 · 811 MB</a>
+      <a class="button download-link" id="download-macArm" href="https://github.com/sungminparkecon/sungminparkecon.github.io/releases/download/v0.9.3/admiral-0.9.3-macos-arm64.zip">Mac (Apple Silicon) preview v0.9.3 · 717 MB</a>
+      <a class="button download-link" id="download-macIntel" href="https://github.com/sungminparkecon/sungminparkecon.github.io/releases/download/v0.9.3/admiral-0.9.3-macos-x86_64.zip">Mac (Intel) preview v0.9.3 · 719 MB</a>
     </div>
     <p id="download-status" class="small" role="status">Release notes and checksums: <a href="https://github.com/sungminparkecon/sungminparkecon.github.io/releases/tag/v0.9.3">v0.9.3</a>.</p>
     <p class="small">Feedback is welcome at <a href="mailto:sungminpark@ntu.edu.tw">sungminpark@ntu.edu.tw</a>.</p>
@@ -66,14 +68,14 @@
           <tr><th scope="row">Graphics</th><td>Integrated graphics; software fallback available</td><td>Hardware-accelerated OpenGL on Linux</td></tr>
         </tbody>
       </table>
-      <p>Platform targets: Windows 10/11 (64-bit preview), or Linux / Steam Deck (x86-64, X11 or XWayland). Windows currently uses software rendering. Native Windows validation and Steam Deck display, controller, audio and suspend checks remain pending; macOS is not yet available.</p>
+      <p>Platform targets: Windows 10/11 (64-bit), Linux / Steam Deck (x86-64, X11 or XWayland), and Mac (Apple Silicon or Intel). Mac builds were checked on hosted macOS 15 systems. Windows and Mac use software rendering. Physical Windows, Mac and Steam Deck testing remains pending.</p>
       <p>Mouse and keyboard or a controller. The packaged game includes its runtime and runs offline.</p>
     </details>
     <details>
       <summary>Installation &amp; project notes</summary>
-      <p>Extract the full archive. On Windows, open <strong>Admiral.exe</strong>; on Linux, run <strong>admiral</strong> inside the Admiral folder. Play with a mouse and keyboard or a controller. Press F11 to switch between fullscreen and a window. No account or internet connection is required.</p>
-      <p>Windows is a 64-bit preview checked under Wine; native Windows and physical Steam Deck testing remain in progress. Linux / Steam Deck uses the x86-64 Linux package. A playable macOS build is not yet available.</p>
-      <p>The game includes eight historical campaign battles, a Random Campaign, and standalone Quick and Epic battles. Screenshots show the English Linux v0.9.3 build. Both downloads include the 0.9.3 gameplay and artwork; Windows uses the Tk renderer.</p>
+      <p>Extract the full archive. On Windows, open <strong>Admiral.exe</strong>; on Linux, run <strong>admiral</strong> inside the Admiral folder. On Mac, choose the download for your processor, extract the archive and open <strong>Admiral.app</strong>. Play with a mouse and keyboard or a controller. Press F11 to switch between fullscreen and a window. No account or internet connection is required.</p>
+      <p>Windows startup was checked under Wine, and both Mac builds passed startup and bundled asset/save checks on hosted Macs. The Mac apps are not Apple-notarized, so macOS may block them when first opened. Physical device testing remains pending. Linux / Steam Deck uses the x86-64 Linux package.</p>
+      <p>The game includes eight historical campaign battles, a Random Campaign, and standalone Quick and Epic battles. Screenshots show the English Linux v0.9.3 build. All downloads include the same 0.9.3 gameplay and artwork.</p>
       <p>This is historical fiction: dialogue, maps, fleet sizes and rules are adapted for play.</p>
       <p><a id="download-sources" href="https://github.com/sungminparkecon/sungminparkecon.github.io/releases/download/v0.9.3/admiral-0.9.3-linux-third-party-sources.tar.gz">Third-party library sources · 512 MB</a> are provided separately for the bundled Linux libraries. They are not needed to play.</p>
       <p>Designed and directed by Sungmin Park. Art, music scores, text and code were produced with generative AI tools under the author's direction and review. Music and sound effects use credited recordings. Nothing is generated while you play.</p>

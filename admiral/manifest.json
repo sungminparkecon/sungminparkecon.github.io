@@ -2,7 +2,7 @@
   "version": "0.9.3",
   "files": {
     ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "README.md": "aaa80cf2737dc2f96a861a4b9f92302f80d5d532db6ca6de8f8561b9a0209d2c",
+    "README.md": "3ca6137b32e49cd5f0528efb75b9283bbaf9b0240d24d23983c0b9fac9630c00",
     "assets/Nanum-OFL.txt": "8eb1c1019fe7fe6d0b6e7d7bbbba1d9cbdd969d8c5f26455708f6cfb8a77284c",
     "assets/NanumMyeongjo-Regular.ttf": "7ed9e8653a8ed04285d51dc343ffea6eb3d9c73afc27383ea8929ee4ffd03205",
     "assets/icon.png": "67ad7f70b3e0ecebdc68672e3ba3535e5b4f5cbeffe18946e14e996f4ddcdbf9",
@@ -20,10 +20,10 @@
     "assets/screenshots/story-0.9.3.png": "b303583fa28c6f17a39fb2892e8fca23295d114221dd274f8aef24366abacdb8",
     "assets/screenshots/story-0.9.3.webp": "9e327d4e5417c1645270400e10a4e10abae6a00811f646b015aed2a14b7334c4",
     "assets/title.webp": "5e4e089bc358a4f9871f3a17c77eddfc98a486102a27fc99da0c86adfbfbc338",
-    "index.html": "e3362a228f345fe9f79347bad229bd7c20d1b14179d5b6c6f9e9bbc8f33b4457",
-    "ko.html": "15c34e08b6d82951e3ac146c4f7d0e5339503433fe41ab063eae35a9ef9aa71d",
-    "site-config.js": "cd4669d6e944f4da5dc16c0b35cad64cb5ab0907a36b360c95a2d813a8dfcba4",
-    "site.js": "2582abfbf75dcc9b1dabe5f96b04723ce0aa2d7d95457767ddfe4fd9b0a6f5ec",
+    "index.html": "f4a65cf73f2043bbee49b9be6f365ce575e5dfe81ad8b754caf9e4d7cdac64ad",
+    "ko.html": "6b792ee5b333f1797c473ab9d17b437b8bf8521c07dd708f1284ca6355b8977e",
+    "site-config.js": "b547f08926780a7efa9567fcd720e0c967af8552a555c81abbfa64209f64ee78",
+    "site.js": "380aac327b5a6c6d21cd6e34a9928cf22d172b5094d3591c469a58cd9829aafe",
     "style.css": "03e350d37d5ebf1ee9d0461cef74635c28f352292fa53f0c1d4734092824abbe"
   },
   "scope": "Static website and public-facing media only; no game sources or binary archives."

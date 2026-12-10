@@ -1,9 +1,9 @@
-# Admiral website: Windows and Linux 0.9.3 preview
+# Admiral website: Windows, Linux and Mac 0.9.3 preview
 
 Prepared locally 2026-12-11. The user selected an updated public preview.
 **Upload and verify the 0.9.3 release assets before deploying these website files.**
-Windows and Linux packages are built and locally validated. Remote verification
-is recorded in `../github-0.9.3-draft-verification.json`; deployment status is
+All platform packages are built and validated within the documented limits. Public verification
+is recorded in `../github-0.9.3-public-verification.json`; deployment status is
 recorded separately in the project handoff.
 
 ## Publication order
@@ -11,10 +11,10 @@ recorded separately in the project handoff.
 1. In `sungminparkecon/sungminparkecon.github.io`, prepare a GitHub prerelease tagged
    `v0.9.3` using `../github-release-0.9.3.md`. Do not put proprietary game source
    in this public repository.
-2. Upload the six Windows/Linux archive/checksum files listed in `../release-0.9.3.json`
-   from `~/Games/Admiral/dist/`. Include matching third-party sources. Verify the
-   uploaded bytes/checksums before making the release public.
-3. Publish the prerelease when the author chooses. Confirm all six direct asset
+2. Upload the ten platform archive/checksum files listed in `../release-0.9.3.json`.
+   Include matching third-party library sources and both Mac architectures.
+   Verify uploaded bytes and checksums before deploying download links.
+3. Publish the prerelease when the author chooses. Confirm all ten direct asset
    links work. Check actual release visibility before deployment.
 4. Copy this directory's contents into the personal-site repository's `admiral/`
    folder, preserving its root homepage and other files. Review, commit and push
@@ -34,11 +34,11 @@ is a folder, not the public download repository. Linux and its sources use
 v0.9.3. Windows also uses v0.9.3, with its own filename, size and visible
 version label. JavaScript and static HTML agree, including when JS is disabled.
 Windows is built with Windows Python under Wine and uses Tk rendering.
-No Mac application is included.
+Mac downloads are separate Apple Silicon and Intel apps, built and checked on hosted macOS 15 runners. They use Tk and are ad-hoc signed, without Developer ID signing or Apple notarization.
 
 Linux compressed size is 811,238,511 bytes (811 MB); third-party sources are
 511,571,682 bytes (512 MB). Windows is 717,084,665 bytes (717 MB), from the current
-release inventory. These are decimal download sizes.
+release inventory. Mac Apple Silicon is 716,744,777 bytes (717 MB), and Intel is 718,792,869 bytes (719 MB). These are decimal download sizes.
 
 ## Screenshots and copy
 
@@ -58,7 +58,7 @@ Older 0.7.0 images remain preserved, but are not selected by the gallery.
 Keep the approved title painting and font licence. Report provisional CPU/RAM
 requirements as targets, not measured minimums. Four GB free space provides
 extraction headroom; the Linux package contains about 1.11 GB of files. Physical
-Deck, native Windows/Mac, clean-machine Linux and human campaign balance remain
+Deck, native Windows hardware, physical Mac, clean-machine Linux and human campaign balance remain
 open. Source and prior packaged Linux validation are documented separately.
 
 ## Editorial style

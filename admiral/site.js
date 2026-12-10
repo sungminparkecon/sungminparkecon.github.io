@@ -13,8 +13,8 @@ thumbs.forEach(button => button.addEventListener('click', () => {
 const config = window.ADMIRAL_SITE || {};
 const korean = document.documentElement.lang === 'ko';
 const labels = korean
-  ? ['Windows 체험판', 'Linux 체험판', '외부 라이브러리 소스 코드']
-  : ['Windows preview', 'Linux preview', 'Third-party library sources'];
+  ? ['Windows 체험판', 'Linux 체험판', '외부 라이브러리 소스 코드', 'Mac (Apple Silicon) 체험판', 'Mac (Intel) 체험판']
+  : ['Windows preview', 'Linux preview', 'Third-party library sources', 'Mac (Apple Silicon) preview', 'Mac (Intel) preview'];
 let repository = config.repository || '';
 if (!repository && location.hostname.endsWith('.github.io')) {
   const owner = location.hostname.slice(0, -10);
@@ -23,7 +23,7 @@ if (!repository && location.hostname.endsWith('.github.io')) {
 }
 if (/^[\w.-]+\/[\w.-]+$/.test(repository)) {
   const releases = 'https://github.com/' + repository + '/releases/download/';
-  for (const [platform, label, file] of [['windows', labels[0], config.windowsFile], ['linux', labels[1], config.linuxFile], ['sources', labels[2], config.sourcesFile]]) {
+  for (const [platform, label, file] of [['windows', labels[0], config.windowsFile], ['linux', labels[1], config.linuxFile], ['sources', labels[2], config.sourcesFile], ['macArm', labels[3], config.macArmFile], ['macIntel', labels[4], config.macIntelFile]]) {
     if (!file) continue;
     const link = document.getElementById('download-' + platform);
     const tag = config[platform + 'Tag'] || config.releaseTag;

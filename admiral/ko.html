@@ -46,10 +46,12 @@
   </section>
   <section class="download-section" id="download" aria-labelledby="download-title">
     <h2 id="download-title">게임 다운로드</h2>
-    <p>공개 체험판 · Linux v0.9.3 · Windows v0.9.3<br>1인용 · 한국어, 영어, 중국어 번체, 일본어 지원</p>
+    <p>공개 체험판 · Linux · Windows · macOS · v0.9.3<br>1인용 · 한국어, 영어, 중국어 번체, 일본어 지원</p>
     <div class="downloads">
       <a class="button download-link" id="download-windows" href="https://github.com/sungminparkecon/sungminparkecon.github.io/releases/download/v0.9.3/admiral-0.9.3-windows-x86_64.zip">Windows 체험판 v0.9.3 · 717 MB</a>
       <a class="button download-link" id="download-linux" href="https://github.com/sungminparkecon/sungminparkecon.github.io/releases/download/v0.9.3/admiral-0.9.3-linux-x86_64.tar.gz">Linux 체험판 v0.9.3 · 811 MB</a>
+      <a class="button download-link" id="download-macArm" href="https://github.com/sungminparkecon/sungminparkecon.github.io/releases/download/v0.9.3/admiral-0.9.3-macos-arm64.zip">Mac (Apple Silicon) 체험판 v0.9.3 · 717 MB</a>
+      <a class="button download-link" id="download-macIntel" href="https://github.com/sungminparkecon/sungminparkecon.github.io/releases/download/v0.9.3/admiral-0.9.3-macos-x86_64.zip">Mac (Intel) 체험판 v0.9.3 · 719 MB</a>
     </div>
     <p id="download-status" class="small" role="status">업데이트 내역 및 체크섬: <a href="https://github.com/sungminparkecon/sungminparkecon.github.io/releases/tag/v0.9.3">v0.9.3</a>.</p>
     <p class="small">플레이 소감이나 발견한 오류를 <a href="mailto:sungminpark@ntu.edu.tw">sungminpark@ntu.edu.tw</a>로 보내 주세요.</p>
@@ -66,14 +68,14 @@
           <tr><th scope="row">그래픽</th><td>내장 그래픽 또는 소프트웨어 렌더링</td><td>Linux에서 OpenGL 하드웨어 가속 지원</td></tr>
         </tbody>
       </table>
-      <p>Windows 10/11(64비트)과 데스크톱 Linux x86-64(X11 또는 XWayland)를 대상으로 개발하고 있습니다. Windows 체험판은 현재 소프트웨어 렌더링을 사용합니다. 실제 Windows 기기와 Steam Deck에서는 아직 테스트를 마치지 못했습니다. macOS 버전은 아직 없습니다.</p>
+      <p>Windows 10/11(64비트), Linux / Steam Deck(x86-64, X11 또는 XWayland), Mac(Apple Silicon 또는 Intel)을 대상으로 개발하고 있습니다. Mac 버전은 클라우드의 macOS 15 환경에서 확인했습니다. Windows와 Mac에서는 소프트웨어 렌더링을 사용합니다. 실제 Windows, Mac 기기와 Steam Deck에서의 테스트는 아직 남아 있습니다.</p>
       <p>마우스와 키보드, 또는 컨트롤러로 플레이할 수 있습니다. 실행에 필요한 프로그램이 함께 들어 있어 별도로 설치할 필요가 없으며, 인터넷 연결 없이도 즐길 수 있습니다.</p>
     </details>
     <details>
       <summary>설치 및 제작 안내</summary>
-      <p>내려받은 파일의 압축을 모두 풀고, Windows에서는 <strong>Admiral.exe</strong>를 실행하세요. Linux에서는 Admiral 폴더 안의 <strong>admiral</strong>을 실행하면 됩니다. 마우스와 키보드, 또는 컨트롤러로 조작하며, F11로 전체 화면과 창 모드를 오갈 수 있습니다. 회원 가입이나 인터넷 연결은 필요하지 않습니다.</p>
-      <p>Windows용은 Wine에서 실행을 확인한 64비트 체험판입니다. 실제 Windows 기기와 Steam Deck에서는 아직 테스트를 마치지 못했습니다. Linux / Steam Deck은 같은 x86-64 패키지를 사용하며, macOS 버전은 아직 없습니다.</p>
-      <p>여덟 차례의 해전을 따라가는 역사 전역과 무작위 전역을 즐길 수 있습니다. 한 판씩 따로 즐기는 빠른 전투와 대규모 전투도 있습니다. 위 스크린샷은 Linux v0.9.3의 영어 화면입니다. 두 다운로드 모두 0.9.3의 게임 내용과 그림을 포함하며, Windows에서는 Tk 렌더러를 사용합니다.</p>
+      <p>내려받은 파일의 압축을 모두 풀고, Windows에서는 <strong>Admiral.exe</strong>를 실행하세요. Linux에서는 Admiral 폴더 안의 <strong>admiral</strong>을 실행하면 됩니다. Mac에서는 프로세서에 맞는 파일을 받아 압축을 풀고 <strong>Admiral.app</strong>을 여세요. 마우스와 키보드, 또는 컨트롤러로 조작하며, F11로 전체 화면과 창 모드를 오갈 수 있습니다. 회원 가입이나 인터넷 연결은 필요하지 않습니다.</p>
+      <p>Windows 버전은 Wine에서 실행을 확인했습니다. 두 Mac 버전은 클라우드의 Mac에서 실행, 포함된 자료와 저장 기능을 점검했습니다. Mac 앱은 Apple 공증을 받지 않아 처음 열 때 macOS가 실행을 차단할 수 있습니다. 실제 기기에서의 테스트는 아직 남아 있습니다. Linux와 Steam Deck은 같은 x86-64 패키지를 사용합니다.</p>
+      <p>여덟 차례의 해전을 따라가는 역사 전역과 무작위 전역을 즐길 수 있습니다. 한 판씩 따로 즐기는 빠른 전투와 대규모 전투도 있습니다. 위 스크린샷은 Linux v0.9.3의 영어 화면입니다. 모든 다운로드에는 같은 0.9.3 게임 내용과 그림이 들어 있습니다.</p>
       <p>이 게임은 역사를 바탕으로 한 창작물입니다. 대사와 지도, 함대 규모, 전투 규칙은 게임에 맞게 각색했습니다.</p>
       <p><a id="download-sources" href="https://github.com/sungminparkecon/sungminparkecon.github.io/releases/download/v0.9.3/admiral-0.9.3-linux-third-party-sources.tar.gz">외부 라이브러리 소스 코드 · 512 MB</a>는 Linux용 게임에 함께 들어 있는 라이브러리의 소스 코드입니다. 게임을 플레이할 때는 받지 않아도 됩니다.</p>
       <p>Sungmin Park이 기획하고 제작했습니다. 그림, 악보, 글, 코드는 생성형 AI 도구를 활용해 만들고 직접 검토했습니다. 음악과 효과음에는 녹음된 음원을 사용했으며, 각 음원의 출처를 표기했습니다. 플레이 중에 AI가 새로운 내용을 생성하지는 않습니다.</p>
