@@ -1,4 +1,4 @@
-# Admiral website — Windows and Linux 0.9.3 preview
+# Admiral website: Windows and Linux 0.9.3 preview
 
 Prepared locally 2026-12-11. The user selected an updated public preview.
 **Upload and verify the 0.9.3 release assets before deploying these website files.**
@@ -60,3 +60,13 @@ requirements as targets, not measured minimums. Four GB free space provides
 extraction headroom; the Linux package contains about 1.11 GB of files. Physical
 Deck, native Windows/Mac, clean-machine Linux and human campaign balance remain
 open. Source and prior packaged Linux validation are documented separately.
+
+## Editorial style
+
+Apply the author’s academic writing preferences to website prose: direct, concrete
+explanation with natural sentence variety, clear progression and no redundant
+summaries or catchy compressed contrasts. Avoid em dashes and en dashes; choose
+ordinary punctuation or write the relationship explicitly. Screenshot captions
+describe the scene; technical capture details belong in provenance records.
+The Myeongnyang caption begins “Battle of Myeongnyang. Yi leads”. Keep the initial
+caption, gallery selection text and both languages synchronized.
