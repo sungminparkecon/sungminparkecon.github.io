@@ -32,13 +32,13 @@
     "assets/screenshots/story-0.9.3.png": "b303583fa28c6f17a39fb2892e8fca23295d114221dd274f8aef24366abacdb8",
     "assets/screenshots/story-0.9.3.webp": "9e327d4e5417c1645270400e10a4e10abae6a00811f646b015aed2a14b7334c4",
     "assets/title.webp": "5e4e089bc358a4f9871f3a17c77eddfc98a486102a27fc99da0c86adfbfbc338",
-    "index.html": "801914f61b8ed0ca9b1a1ea698d2827b167ccd11d54eb75a4cbdf41f8c08927f",
-    "ja.html": "d71d27c82cb37f22bbd6c73c71f993d7b72fbafb6f813a35dc0203d24e933b0c",
-    "ko.html": "b3d85faecc165262be7313490d52bb3cce6f4c4b7ef6168f920c6c20c6a179eb",
+    "index.html": "16eda440e7c993ced93ec58fec28d3a69bafb46707a0e880884e496c0c0181b0",
+    "ja.html": "a75512762eca9a87d92b3929d0a6c9e28cc07788460a8d6cd9ffd5910cfd7286",
+    "ko.html": "d6e82c2b32301776b8a06b11e7e170126888ef3695cc33467a3e694f182b27ec",
     "site-config.js": "472b451fc3278a57d3886030f014d5cbec0397f591cfb7df1745eb6733f7583a",
     "site.js": "860266226df39c03883c8aac01b065b1522df93abb78daa5d18c0330653181db",
     "style.css": "5df6021c9d182acd658c89147bb1ce90e68ad51de643d0da5da782772168d45c",
-    "zh-Hant.html": "414000a0f2f7268c0d8e930d52cb34de4b381891915144b6dae7a917b9c1f36d"
+    "zh-Hant.html": "9e9afb9d433ecaf043ba3654ece92928165ca28f76207d320513bd287ab4afa6"
   },
   "scope": "Static website and public-facing media only; no game sources or binary archives."
 }
