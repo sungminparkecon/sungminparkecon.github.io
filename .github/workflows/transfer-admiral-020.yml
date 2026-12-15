@@ -1,0 +1,44 @@
+name: Attach verified 0.20.0 Mac draft packages
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  transfer:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Verify and attach only the approved draft files
+        shell: python
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ADMIRAL_020_ARM64_ARTIFACT: ${{ secrets.ADMIRAL_020_ARM64_ARTIFACT }}
+          ADMIRAL_020_INTEL_ARTIFACT: ${{ secrets.ADMIRAL_020_INTEL_ARTIFACT }}
+        run: |
+          import os, json, pathlib, hashlib, subprocess, urllib.request, zipfile
+          repo='sungminparkecon/sungminparkecon.github.io'
+          release=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/releases/482978052']))
+          assert release['draft'] and release['tag_name']=='v0.20.0'
+          records=[{'archive': 'admiral-0.20.0-macos-arm64.zip', 'sha256': '13c6ab01b90eb9bc33b93044e141a846d32ae71682fccbb7cea4233774aa040a', 'artifact_sha256': '834e42a0257ad3b7ba3c0c536021efd344bfb5fb03d458b8260787fa0cf2df24', 'secret': 'ADMIRAL_020_ARM64_ARTIFACT'}, {'archive': 'admiral-0.20.0-macos-x86_64.zip', 'sha256': '23e450eca6648e6acb77216e4f6237035185a33d481c9efd4824d77ad48b30cc', 'artifact_sha256': 'b8c7ac2490a76d47b8383755e77bafc83580d84dc75f939dd0ec34a5f97c77f4', 'secret': 'ADMIRAL_020_INTEL_ARTIFACT'}]
+          root=pathlib.Path(os.environ['RUNNER_TEMP'])/'admiral-transfer';root.mkdir()
+          for item in records:
+              target=root/(item['archive']+'.artifact.zip')
+              url=os.environ[item['secret']]
+              print('::add-mask::'+url)
+              with urllib.request.urlopen(url,timeout=120) as response, target.open('wb') as output:
+                  import shutil
+                  shutil.copyfileobj(response,output)
+              with target.open('rb') as source: assert hashlib.file_digest(source,'sha256').hexdigest()==item['artifact_sha256']
+              with zipfile.ZipFile(target) as source:
+                  for name in (item['archive'],item['archive']+'.sha256'):
+                      (root/name).write_bytes(source.read(name))
+              package=root/item['archive']
+              with package.open('rb') as source: assert hashlib.file_digest(source,'sha256').hexdigest()==item['sha256']
+              assert (root/(item['archive']+'.sha256')).read_text().split()[0]==item['sha256']
+              current=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/releases/482978052']))
+              assets={a['name']:a for a in current['assets']}
+              if item['archive'] in assets:
+                  assert assets[item['archive']]['digest']=='sha256:'+item['sha256']
+              else:
+                  subprocess.run(['gh','release','upload','v0.20.0','-R',repo,str(package)],check=True)
+              print('Verified and attached '+item['archive'])
+          assert json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/releases/482978052']))['draft']
