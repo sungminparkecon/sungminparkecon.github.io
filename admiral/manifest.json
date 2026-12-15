@@ -2,7 +2,7 @@
   "version": "0.20.0",
   "files": {
     ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "README.md": "f15cd1202be7d1d5f94f553b474e325e4ed69de241865c34bcbb0fcc197e6cd4",
+    "README.md": "4ebf548657345329949c4f9bda8ec91ad8adf3d66fbcd69e965e282a8938f426",
     "assets/Nanum-OFL.txt": "8eb1c1019fe7fe6d0b6e7d7bbbba1d9cbdd969d8c5f26455708f6cfb8a77284c",
     "assets/NanumMyeongjo-Regular.ttf": "7ed9e8653a8ed04285d51dc343ffea6eb3d9c73afc27383ea8929ee4ffd03205",
     "assets/icon.png": "67ad7f70b3e0ecebdc68672e3ba3535e5b4f5cbeffe18946e14e996f4ddcdbf9",
@@ -32,13 +32,13 @@
     "assets/screenshots/story-0.9.3.png": "b303583fa28c6f17a39fb2892e8fca23295d114221dd274f8aef24366abacdb8",
     "assets/screenshots/story-0.9.3.webp": "9e327d4e5417c1645270400e10a4e10abae6a00811f646b015aed2a14b7334c4",
     "assets/title.webp": "5e4e089bc358a4f9871f3a17c77eddfc98a486102a27fc99da0c86adfbfbc338",
-    "index.html": "16eda440e7c993ced93ec58fec28d3a69bafb46707a0e880884e496c0c0181b0",
-    "ja.html": "a75512762eca9a87d92b3929d0a6c9e28cc07788460a8d6cd9ffd5910cfd7286",
-    "ko.html": "d6e82c2b32301776b8a06b11e7e170126888ef3695cc33467a3e694f182b27ec",
+    "index.html": "da2ca4b69d2a859af3f9afeb214c478d5bf2af4beb41d77b6f6d03fc96320097",
+    "ja.html": "aca1f29393c12499aea13bb71e9188fc9d0fbdaa453d0f83445f3db4c7aa9404",
+    "ko.html": "f08bcc678a0996d6666b3e81993bd97fb966056904acf156be80336b24383b35",
     "site-config.js": "472b451fc3278a57d3886030f014d5cbec0397f591cfb7df1745eb6733f7583a",
     "site.js": "860266226df39c03883c8aac01b065b1522df93abb78daa5d18c0330653181db",
     "style.css": "5df6021c9d182acd658c89147bb1ce90e68ad51de643d0da5da782772168d45c",
-    "zh-Hant.html": "9e9afb9d433ecaf043ba3654ece92928165ca28f76207d320513bd287ab4afa6"
+    "zh-Hant.html": "db42f914f82b9ef3c454ac8313f06c2fd2e253fc25d4ac6336cd0d33f5eff33c"
   },
   "scope": "Static website and public-facing media only; no game sources or binary archives."
 }

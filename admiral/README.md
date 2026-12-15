@@ -8,7 +8,7 @@ site-config.js and the four static HTML pages use the same 0.20.0 filenames and 
 
 ## Screenshots and gameplay copy
 
-English is the default. Korean, Traditional Chinese and Japanese pages synchronize downloads, mechanics, captions and accessibility text. Static links remain usable without JavaScript. The mechanics section describes four-round wreckage costs, daytime visibility and observed-state computer play.
+English is the default. Korean, Traditional Chinese and Japanese pages synchronize downloads, mechanics, captions and accessibility text. Static links remain usable without JavaScript. The strategy section explains broadside positioning, supporting fire, channels, boarding decisions and fleet preservation. Wreckage is one tactical consideration; numerical rules remain in the release notes and Battle Guide.
 
 The gallery contains three unretouched 1920×1080 English native Linux GPU captures from 0.20.0: the normal Myeongnyang opening, turn-six Okpo wreckage after ordinary engine Auto Play, and an opening story card. Dev mode unlocks chapters only; ship positions, classes, ranks, fog, readiness and battle stats are unedited. No player saves were used. The screenshot provenance file records source images, hashes, renderer and camera. Originals and battle state records are preserved under ~/Games/Admiral/build/website-shots-0.20.0/. Older screenshots remain preserved but are not selected in the gallery.
 
