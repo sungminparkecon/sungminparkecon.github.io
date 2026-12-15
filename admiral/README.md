@@ -35,3 +35,7 @@ caption, gallery selection text and both languages synchronized.
 ## Platform icons
 
 The download buttons use locally hosted Windows, Linux and Apple icons from Simple Icons 11.15.0. Sources, original SVG hashes, license and disclaimer are in `assets/platforms/`. They identify the downloads and are hidden from screen readers because the adjacent labels already name each platform. Both static HTML and JavaScript retain the icons.
+
+## Painted battle slideshow
+
+The nine historical summaries appear in one manually controlled panel, with previous/next buttons, a battle selector, keyboard arrows and localized status announcements. There is no autoplay. Each battle uses an existing approved game painting, re-encoded without cropping; asset provenance is in assets/battles/provenance.json. Without JavaScript the panel remains horizontally scrollable. Sources and all four languages remain synchronized.

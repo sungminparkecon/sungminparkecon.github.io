@@ -47,3 +47,31 @@ if (/^[\w.-]+\/[\w.-]+$/.test(repository)) {
   release.textContent = config.releaseTag;
   status.append(release);
 }
+
+// Manual battle slideshow: one painting and its history, with no timed changes.
+const battleCarousel = document.querySelector('.battle-carousel');
+if (battleCarousel) {
+  const slides = Array.from(battleCarousel.querySelectorAll('.battle-slide'));
+  const select = battleCarousel.querySelector('#battle-select');
+  const count = battleCarousel.querySelector('.battle-count');
+  const status = battleCarousel.querySelector('#battle-status');
+  let current = 0;
+  function showBattle(index, announce = true) {
+    current = (index + slides.length) % slides.length;
+    slides.forEach((slide, i) => { slide.hidden = i !== current; });
+    select.value = String(current);
+    count.textContent = `${current + 1} / ${slides.length}`;
+    if (announce) status.textContent = `${count.textContent} · ${slides[current].querySelector('h3').textContent}`;
+  }
+  battleCarousel.classList.add('is-interactive');
+  battleCarousel.querySelector('.battle-controls').hidden = false;
+  battleCarousel.querySelector('[data-battle-prev]').addEventListener('click', () => showBattle(current - 1));
+  battleCarousel.querySelector('[data-battle-next]').addEventListener('click', () => showBattle(current + 1));
+  select.addEventListener('change', () => showBattle(Number(select.value)));
+  battleCarousel.addEventListener('keydown', event => {
+    if (event.target === select || !['ArrowLeft', 'ArrowRight'].includes(event.key)) return;
+    event.preventDefault();
+    showBattle(current + (event.key === 'ArrowRight' ? 1 : -1));
+  });
+  showBattle(0, false);
+}

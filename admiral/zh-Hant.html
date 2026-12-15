@@ -15,9 +15,9 @@
   <link rel="alternate" hreflang="ja" href="ja.html">
   <link rel="alternate" hreflang="x-default" href="index.html">
   <link rel="icon" href="assets/icon.png">
-  <link rel="stylesheet" href="style.css?v=0.20.0-3">
+  <link rel="stylesheet" href="style.css?v=0.20.0-4">
   <script src="site-config.js?v=0.20.0" defer></script>
-  <script src="site.js" defer></script>
+  <script src="site.js?v=0.20.0-4" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">跳至主要內容</a>
@@ -56,17 +56,27 @@
   <section class="battles-section" id="battles" aria-labelledby="battles-title">
     <h2 id="battles-title">從玉浦到露梁</h2>
     <p class="battles-intro">戰役模式收錄九場海戰，帶你走過1592年至1598年日本侵朝戰爭中的海上戰場。</p>
-    <ol class="battle-list">
-      <li><p class="battle-year">1592</p><h3>玉浦</h3><p>李舜臣在巨濟島玉浦擊敗停泊的日軍艦船，贏得戰爭中的首場海戰。當時不少日軍正在岸上搶掠，朝鮮水軍趁勢發起攻擊。</p><a class="battle-source" href="https://encykorea.aks.ac.kr/Article/E0038825">歷史資料<span class="sr-only">: 玉浦</span></a></li>
-      <li><p class="battle-year">1592</p><h3>泗川</h3><p>龜船在這場戰役中首次投入李舜臣的海上作戰，協助朝鮮水軍擊敗泗川的日軍艦船。</p><a class="battle-source" href="https://gwanghwamun.seoul.go.kr/contents/information.do?cid=1&amp;lid=2&amp;t=con">歷史資料<span class="sr-only">: 泗川</span></a></li>
-      <li><p class="battle-year">1592</p><h3>唐浦</h3><p>李舜臣在今日統營一帶的唐浦攻擊日本艦隊，並運用龜船擊破敵軍的指揮艦。</p><a class="battle-source" href="https://gwanghwamun.seoul.go.kr/contents/information.do?cid=1&amp;lid=2&amp;t=con">歷史資料<span class="sr-only">: 唐浦</span></a></li>
-      <li><p class="battle-year">1592</p><h3>閑山島</h3><p>李舜臣將日本艦隊從狹窄的見乃梁引向閑山島外海。朝鮮水軍展開著名的鶴翼陣，以火炮集中攻擊。</p><a class="battle-source" href="https://contents.history.go.kr/mobile/hm/view.do?levelId=hm_079_0040">歷史資料<span class="sr-only">: 閑山島</span></a></li>
-      <li><p class="battle-year">1592</p><h3>釜山浦</h3><p>朝鮮水軍進攻日本侵略軍的重要據點釜山浦，攻擊港內停泊的艦船。這場海戰將戰線推向有日軍岸防部隊駐守的港口。</p><a class="battle-source" href="https://www.nl.go.kr/NL/contents/N20103000000.do?schIdSub=CO0000004173&amp;schM=contView">歷史資料<span class="sr-only">: 釜山浦</span></a></li>
-      <li><p class="battle-year">1594</p><h3>第二次唐項浦海戰</h3><p>第二次唐項浦海戰中，李舜臣的艦隊先封鎖日軍退路，再攻擊灣內的艦船。封鎖部隊與攻擊部隊分工配合，是這次作戰的關鍵。</p><a class="battle-source" href="https://encykorea.aks.ac.kr/Article/E0013958">歷史資料<span class="sr-only">: 第二次唐項浦海戰</span></a></li>
-      <li><p class="battle-year">1597</p><h3>漆川梁</h3><p>李舜臣被免職後，元均率領的朝鮮水軍在漆川梁遭受慘敗。李舜臣復職時，只能從倖存的少數艦船著手，重新整頓水軍。</p><a class="battle-source" href="https://contents.history.go.kr/mobile/kc/view.do?levelId=kc_i302300">歷史資料<span class="sr-only">: 漆川梁</span></a></li>
-      <li><p class="battle-year">1597</p><h3>鳴梁</h3><p>漆川梁慘敗後，重新掌軍的李舜臣率領僅存的十三艘戰船，迎戰數量遠多於己方的日本艦隊。鳴梁海峽的勝利讓朝鮮水軍得以繼續作戰。</p><a class="battle-source" href="https://theme.archives.go.kr/next/sillok/sub3_2.do">歷史資料<span class="sr-only">: 鳴梁</span></a></li>
-      <li><p class="battle-year">1598</p><h3>露梁</h3><p>李舜臣與明朝水軍提督陳璘並肩作戰，攔截試圖打通撤退路線的日本艦隊。這場戰爭最後的大規模海戰以聯軍獲勝告終，李舜臣卻在戰鬥中陣亡。</p><a class="battle-source" href="https://encykorea.aks.ac.kr/Article/E0012716">歷史資料<span class="sr-only">: 露梁</span></a></li>
+    <div class="battle-carousel" role="region" aria-label="海戰圖畫與故事">
+    <ol class="battle-list" id="battle-slides">
+      <li class="battle-slide" aria-labelledby="battle-title-0"><img src="assets/battles/okpo.webp" width="1280" height="640" loading="lazy" alt="水軍望向玉浦灣內的船隻，岸邊升起濃煙。"><div class="battle-copy"><p class="battle-year">1592</p><h3 id="battle-title-0">玉浦</h3><p>李舜臣在巨濟島玉浦擊敗停泊的日軍艦船，贏得戰爭中的首場海戰。當時不少日軍正在岸上搶掠，朝鮮水軍趁勢發起攻擊。</p><a class="battle-source" href="https://encykorea.aks.ac.kr/Article/E0038825">歷史資料<span class="sr-only">: 玉浦</span></a></div></li>
+      <li class="battle-slide" aria-labelledby="battle-title-1"><img src="assets/battles/sacheon.webp" width="1280" height="640" loading="lazy" alt="龜船與朝鮮戰船駛向泗川。"><div class="battle-copy"><p class="battle-year">1592</p><h3 id="battle-title-1">泗川</h3><p>龜船在這場戰役中首次投入李舜臣的海上作戰，協助朝鮮水軍擊敗泗川的日軍艦船。</p><a class="battle-source" href="https://gwanghwamun.seoul.go.kr/contents/information.do?cid=1&amp;lid=2&amp;t=con">歷史資料<span class="sr-only">: 泗川</span></a></div></li>
+      <li class="battle-slide" aria-labelledby="battle-title-2"><img src="assets/battles/dangpo.webp" width="1280" height="640" loading="lazy" alt="李舜臣觀察唐浦的日本艦隊。"><div class="battle-copy"><p class="battle-year">1592</p><h3 id="battle-title-2">唐浦</h3><p>李舜臣在今日統營一帶的唐浦攻擊日本艦隊，並運用龜船擊破敵軍的指揮艦。</p><a class="battle-source" href="https://gwanghwamun.seoul.go.kr/contents/information.do?cid=1&amp;lid=2&amp;t=con">歷史資料<span class="sr-only">: 唐浦</span></a></div></li>
+      <li class="battle-slide" aria-labelledby="battle-title-3"><img src="assets/battles/hansando.webp" width="1280" height="640" loading="lazy" alt="李舜臣在閑山島指揮鶴翼陣。"><div class="battle-copy"><p class="battle-year">1592</p><h3 id="battle-title-3">閑山島</h3><p>李舜臣將日本艦隊從狹窄的見乃梁引向閑山島外海。朝鮮水軍展開著名的鶴翼陣，以火炮集中攻擊。</p><a class="battle-source" href="https://contents.history.go.kr/mobile/hm/view.do?levelId=hm_079_0040">歷史資料<span class="sr-only">: 閑山島</span></a></div></li>
+      <li class="battle-slide" aria-labelledby="battle-title-4"><img src="assets/battles/busanpo.webp" width="1280" height="640" loading="lazy" alt="朝鮮艦隊接近釜山浦的日軍泊地。"><div class="battle-copy"><p class="battle-year">1592</p><h3 id="battle-title-4">釜山浦</h3><p>朝鮮水軍進攻日本侵略軍的重要據點釜山浦，攻擊港內停泊的艦船。這場海戰將戰線推向有日軍岸防部隊駐守的港口。</p><a class="battle-source" href="https://www.nl.go.kr/NL/contents/N20103000000.do?schIdSub=CO0000004173&amp;schM=contView">歷史資料<span class="sr-only">: 釜山浦</span></a></div></li>
+      <li class="battle-slide" aria-labelledby="battle-title-5"><img src="assets/battles/danghangpo2.webp" width="1280" height="640" loading="lazy" alt="朝鮮軍官指揮艦隊攻入唐項浦。"><div class="battle-copy"><p class="battle-year">1594</p><h3 id="battle-title-5">第二次唐項浦海戰</h3><p>第二次唐項浦海戰中，李舜臣的艦隊先封鎖日軍退路，再攻擊灣內的艦船。封鎖部隊與攻擊部隊分工配合，是這次作戰的關鍵。</p><a class="battle-source" href="https://encykorea.aks.ac.kr/Article/E0013958">歷史資料<span class="sr-only">: 第二次唐項浦海戰</span></a></div></li>
+      <li class="battle-slide" aria-labelledby="battle-title-6"><img src="assets/battles/chilcheonnyang.webp" width="1280" height="640" loading="lazy" alt="漆川梁的夜裡，朝鮮艦隊陷入火海。"><div class="battle-copy"><p class="battle-year">1597</p><h3 id="battle-title-6">漆川梁</h3><p>李舜臣被免職後，元均率領的朝鮮水軍在漆川梁遭受慘敗。李舜臣復職時，只能從倖存的少數艦船著手，重新整頓水軍。</p><a class="battle-source" href="https://contents.history.go.kr/mobile/kc/view.do?levelId=kc_i302300">歷史資料<span class="sr-only">: 漆川梁</span></a></div></li>
+      <li class="battle-slide" aria-labelledby="battle-title-7"><img src="assets/battles/myeongnyang.webp" width="1280" height="640" loading="lazy" alt="李舜臣的旗艦在波濤洶湧的鳴梁海峽奮戰。"><div class="battle-copy"><p class="battle-year">1597</p><h3 id="battle-title-7">鳴梁</h3><p>漆川梁慘敗後，重新掌軍的李舜臣率領僅存的十三艘戰船，迎戰數量遠多於己方的日本艦隊。鳴梁海峽的勝利讓朝鮮水軍得以繼續作戰。</p><a class="battle-source" href="https://theme.archives.go.kr/next/sillok/sub3_2.do">歷史資料<span class="sr-only">: 鳴梁</span></a></div></li>
+      <li class="battle-slide" aria-labelledby="battle-title-8"><img src="assets/battles/noryang.webp" width="1280" height="640" loading="lazy" alt="露梁戰火未歇，負傷的李舜臣下達最後的命令。"><div class="battle-copy"><p class="battle-year">1598</p><h3 id="battle-title-8">露梁</h3><p>李舜臣與明朝水軍提督陳璘並肩作戰，攔截試圖打通撤退路線的日本艦隊。這場戰爭最後的大規模海戰以聯軍獲勝告終，李舜臣卻在戰鬥中陣亡。</p><a class="battle-source" href="https://encykorea.aks.ac.kr/Article/E0012716">歷史資料<span class="sr-only">: 露梁</span></a></div></li>
     </ol>
+    <div class="battle-controls" hidden>
+      <button type="button" data-battle-prev aria-label="上一場海戰" aria-controls="battle-slides"><span aria-hidden="true">←</span></button>
+      <label class="sr-only" for="battle-select">選擇海戰</label>
+      <select id="battle-select" aria-controls="battle-slides"><option value="0">玉浦</option><option value="1">泗川</option><option value="2">唐浦</option><option value="3">閑山島</option><option value="4">釜山浦</option><option value="5">第二次唐項浦海戰</option><option value="6">漆川梁</option><option value="7">鳴梁</option><option value="8">露梁</option></select>
+      <span class="battle-count" aria-hidden="true">1 / 9</span>
+      <button type="button" data-battle-next aria-label="下一場海戰" aria-controls="battle-slides"><span aria-hidden="true">→</span></button>
+      <span class="sr-only" id="battle-status" role="status" aria-live="polite" aria-atomic="true"></span>
+    </div>
+    </div>
   </section>
   <section class="download-section" id="download" aria-labelledby="download-title">
     <h2 id="download-title">下載《將軍》</h2>

@@ -52,11 +52,24 @@ html:lang(zh-Hant) h1 br,html:lang(ja) h1 br{display:initial}
 .mechanics-section{padding-top:96px;max-width:820px}.mechanics-section p{line-height:1.65;margin-top:18px}@media(max-width:600px){.mechanics-section{padding-top:64px}}
 
 .battles-section{padding-top:80px}.battles-intro{max-width:720px;color:#526057}
-.battle-list{list-style:none;margin:32px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 44px}
-.battle-list li{border-top:1px solid #c9ccbe;padding-top:20px;min-width:0}
+/* Without JavaScript, the same panel scrolls horizontally between paintings. */
+.battle-carousel{margin-top:28px;border:1px solid #c9ccbe;background:#ecebdf}
+.battle-list{list-style:none;margin:0;padding:0;display:grid;grid-auto-flow:column;grid-auto-columns:100%;overflow-x:auto;scroll-snap-type:x mandatory}
+.battle-slide{display:grid;grid-template-columns:56% 44%;min-width:0;scroll-snap-align:start;align-items:center}
+.battle-slide img{display:block;width:100%;height:auto;aspect-ratio:2/1}
+.battle-copy{padding:28px;min-width:0}
 .battle-year{font-size:13px;color:#86614c;letter-spacing:.08em}
-.battle-list h3{font-size:22px;font-weight:500;line-height:1.45;margin:5px 0 12px}
-.battle-list li>p:not(.battle-year){line-height:1.75}
+.battle-list h3{font-size:24px;font-weight:500;line-height:1.45;margin:5px 0 12px}
+.battle-copy>p:not(.battle-year){line-height:1.75}
 .battle-source{display:inline-block;font-size:12px;color:#526057;margin-top:12px}
+.is-interactive .battle-list{display:block;overflow:visible}
+.battle-slide[hidden],.battle-controls[hidden]{display:none}
+.battle-controls{display:flex;align-items:center;justify-content:center;gap:16px;padding:14px 22px;border-top:1px solid #c9ccbe}
+.battle-controls button,.battle-controls select{font:inherit;color:inherit;background:#f7f5ed;border:1px solid #aeb5a7;border-radius:3px;min-height:44px}
+.battle-controls button{width:48px;flex:none;font-size:24px;cursor:pointer}
+.battle-controls select{min-width:0;max-width:320px;flex:1;padding:8px 12px;cursor:pointer}
+.battle-controls button:hover{background:#dfe4d8}
+.battle-controls :focus-visible{outline:3px solid #526f5d;outline-offset:3px}
+.battle-count{font-size:13px;white-space:nowrap;font-variant-numeric:tabular-nums;color:#526057}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
-@media(max-width:600px){.battles-section{padding-top:56px}.battle-list{grid-template-columns:1fr;gap:26px}.battle-list h3{font-size:21px}}
+@media(max-width:700px){.battles-section{padding-top:56px}.battle-slide{grid-template-columns:1fr;align-content:start}.battle-copy{padding:22px}.battle-list h3{font-size:22px}.battle-controls{gap:10px;padding:12px}.battle-controls select{padding:8px 4px}.battle-controls button{width:44px}}
