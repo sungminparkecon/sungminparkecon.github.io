@@ -49,4 +49,4 @@ html:lang(ja) h1,html:lang(ja) h2,html:lang(ja) .wordmark span{font-family:'Noto
 html:lang(zh-Hant) h1,html:lang(ja) h1{letter-spacing:0;line-height:1.4}
 html:lang(zh-Hant) h1 br,html:lang(ja) h1 br{display:initial}
 
-.mechanics-section{padding-top:52px;max-width:820px}.mechanics-section p{line-height:1.65;margin-top:18px}@media(max-width:600px){.mechanics-section{padding-top:36px}}
+.mechanics-section{padding-top:96px;max-width:820px}.mechanics-section p{line-height:1.65;margin-top:18px}@media(max-width:600px){.mechanics-section{padding-top:64px}}
