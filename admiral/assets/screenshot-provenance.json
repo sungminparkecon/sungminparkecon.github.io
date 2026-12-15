@@ -1,58 +1,58 @@
 {
-  "version": "0.9.3",
-  "method": "Unretouched 1920x1080 native Linux GPU captures, English; only camera and selection framed. WebP copies compressed. No player saves used.",
-  "script": "tools/capture_website_screenshots.py",
+  "version": "0.20.0",
+  "method": "Unretouched native Linux GPU captures at 1920×1080, English. PNG originals preserved; WebP delivery copies compressed. No player saves used.",
+  "script": "release/build-0.20.0/capture-website.py",
   "files": [
     {
-      "name": "06-myeongnyang-turn-1-zoom-1.0",
-      "version": "0.9.3",
+      "name": "06-myeongnyang-turn-1-zoom-0.8",
+      "version": "0.20.0",
       "scenario": "myeongnyang",
       "turn": 1,
-      "zoom": 1.0,
+      "zoom": 0.8,
       "camera": [
-        11.065065065065065,
-        13.381867883940615
+        9.664664664664665,
+        13.957997287628361
       ],
       "renderer": "{'renderer': 'opengl', 'flags': 10, 'video_driver': 'x11', 'max_texture_size': [16384, 16384], 'vsync': False, 'device': 'AMD Radeon 890M Graphics (radeonsi, strix1, ACO, DRM 3.64, 6.18.66-1-lts)', 'vendor': 'AMD'}",
-      "sha256": "da65b52c04083ab68c11a278b55cdffff607ec0f8119ac3b354f68f3642d7fa1",
-      "file": "myeongnyang-0.9.3.png",
-      "webp_sha256": "818fdab181ca54bcdbfb70b1584836408d63512ff96069e03b10e81bd9bce40a",
-      "capture_source": "/home/sungmin/Games/Admiral/build/website-shots-0.9.3/06-myeongnyang-turn-1-zoom-1.0.png",
-      "staging": "Dev mode unlocks the chapter. Normal authored fleet, positions, ranks, fog and readiness; no edited battle state. Okpo advanced four turns through engine Auto Play. Myeongnyang is a fresh chapter opening, not a carried veteran fleet."
+      "sha256": "49cf2999c6fe09b6c6a48cd865f60802022dc0e09c57cb72ecd76b978a5c6a4d",
+      "file": "myeongnyang-0.20.0.png",
+      "capture_source": "/home/sungmin/Games/Admiral/build/website-shots-0.20.0/06-myeongnyang-turn-1-zoom-0.8.png",
+      "webp_sha256": "caa21cf0c2c3b19f5756b41ee39a755eae1c2525f4154ccca26b6197f3cc603a",
+      "staging": "Dev mode unlocks the chapter. Normal authored fleet, ranks, fog, readiness and terrain. Okpo advanced through normal Auto Play and enemy turns; wreckage arose from actual combat. No edited battle state. Camera, zoom and selection framed for capture."
     },
     {
-      "name": "05-okpo-battle-panels",
-      "version": "0.9.3",
+      "name": "03-okpo-wreckage-turn-6",
+      "version": "0.20.0",
       "scenario": "fleet",
-      "turn": 5,
-      "zoom": 0.95,
+      "turn": 6,
+      "zoom": 1.25,
       "camera": [
-        8.454454454454453,
-        4.582105653138035
+        5.785385385385386,
+        8.420964360990418
       ],
       "renderer": "{'renderer': 'opengl', 'flags': 10, 'video_driver': 'x11', 'max_texture_size': [16384, 16384], 'vsync': False, 'device': 'AMD Radeon 890M Graphics (radeonsi, strix1, ACO, DRM 3.64, 6.18.66-1-lts)', 'vendor': 'AMD'}",
-      "sha256": "ce680a3277b802c25299cb713116f9b90c1698c609abe299852bc7909617b6bd",
-      "file": "okpo-0.9.3.png",
-      "webp_sha256": "24a977009291dccfab78849a891f455aea2a63bceef366303e146c6f97801339",
-      "capture_source": "/home/sungmin/Games/Admiral/build/website-shots-0.9.3/05-okpo-battle-panels.png",
-      "staging": "Dev mode unlocks the chapter. Normal authored fleet, positions, ranks, fog and readiness; no edited battle state. Okpo advanced four turns through engine Auto Play. Myeongnyang is a fresh chapter opening, not a carried veteran fleet."
+      "sha256": "3b84e78ad6a089e69afafaa240c91f982277f87390adf5c6cb1e8237e75b55e0",
+      "file": "okpo-0.20.0.png",
+      "capture_source": "/home/sungmin/Games/Admiral/build/website-shots-0.20.0/03-okpo-wreckage-turn-6.png",
+      "webp_sha256": "de48754261255ecac3143ba36972b5a7cdd81ae755e9e8ea64324f92b8d65932",
+      "staging": "Dev mode unlocks the chapter. Normal authored fleet, ranks, fog, readiness and terrain. Okpo advanced through normal Auto Play and enemy turns; wreckage arose from actual combat. No edited battle state. Camera, zoom and selection framed for capture."
     },
     {
       "name": "02-okpo-story",
-      "version": "0.9.3",
+      "version": "0.20.0",
       "scenario": "fleet",
       "turn": 1,
-      "zoom": 1,
+      "zoom": 0.6574141709276844,
       "camera": [
-        15.5,
-        7.381867883940614
+        5.483703703703703,
+        4.413888729849739
       ],
       "renderer": "{'renderer': 'opengl', 'flags': 10, 'video_driver': 'x11', 'max_texture_size': [16384, 16384], 'vsync': False, 'device': 'AMD Radeon 890M Graphics (radeonsi, strix1, ACO, DRM 3.64, 6.18.66-1-lts)', 'vendor': 'AMD'}",
-      "sha256": "b303583fa28c6f17a39fb2892e8fca23295d114221dd274f8aef24366abacdb8",
-      "file": "story-0.9.3.png",
-      "webp_sha256": "9e327d4e5417c1645270400e10a4e10abae6a00811f646b015aed2a14b7334c4",
-      "capture_source": "/home/sungmin/Games/Admiral/build/website-shots-0.9.3/02-okpo-story.png",
-      "staging": "Dev mode unlocks the chapter. Normal authored fleet, positions, ranks, fog and readiness; no edited battle state. Okpo advanced four turns through engine Auto Play. Myeongnyang is a fresh chapter opening, not a carried veteran fleet."
+      "sha256": "f4f2d3cd0dcdad3be8202024ea2029a61b1c6cc299e5a40c5bfceaa3fafd8499",
+      "file": "story-0.20.0.png",
+      "capture_source": "/home/sungmin/Games/Admiral/build/website-shots-0.20.0/02-okpo-story.png",
+      "webp_sha256": "9a29c913fb163e2b200413ba89ef8411532ebfb9548d42c35a8bf7729cb004ad",
+      "staging": "Dev mode unlocks the chapter. Normal authored fleet, ranks, fog, readiness and terrain. Okpo advanced through normal Auto Play and enemy turns; wreckage arose from actual combat. No edited battle state. Camera, zoom and selection framed for capture."
     }
   ]
 }

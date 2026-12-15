@@ -1,65 +1,22 @@
-# Admiral website: Windows, Linux and Mac 0.9.3 preview
+# Admiral website: 0.20.0 public preview
 
-Prepared locally 2026-12-11. The user selected an updated public preview.
-**Upload and verify the 0.9.3 release assets before deploying these website files.**
-All platform packages are built and validated within the documented limits. Public verification
-is recorded in `../github-0.9.3-public-verification.json`; deployment status is
-recorded separately in the project handoff.
+Updated 2026-12-15 for Linux / Steam Deck, Windows, Apple Silicon Mac and Intel Mac. All ten public archive/checksum links and uploaded hashes are verified in release/public-0.20.0-verification.json. Deploy only the contents of this directory to the personal website repository's admiral/ folder; preserve its homepage and other files.
 
-## Publication order
+## Release inventory
 
-1. In `sungminparkecon/sungminparkecon.github.io`, prepare a GitHub prerelease tagged
-   `v0.9.3` using `../github-release-0.9.3.md`. Do not put proprietary game source
-   in this public repository.
-2. Upload the ten platform archive/checksum files listed in `../release-0.9.3.json`.
-   Include matching third-party library sources and both Mac architectures.
-   Verify uploaded bytes and checksums before deploying download links.
-3. Publish the prerelease when the author chooses. Confirm all ten direct asset
-   links work. Check actual release visibility before deployment.
-4. Copy this directory's contents into the personal-site repository's `admiral/`
-   folder, preserving its root homepage and other files. Review, commit and push
-   that folder when authorized. Do not change Pages settings or root `.nojekyll`.
-5. Verify the deployed all four localized HTML pages, download links, gallery and hashes.
+site-config.js and the four static HTML pages use the same 0.20.0 filenames and decimal download sizes: Linux 901 MB (901,175,672 bytes), Windows 813 MB (812,570,093), Apple Silicon 812 MB (812,393,275), Intel Mac 814 MB (814,439,547), and Linux third-party sources 512 MB (511,571,684). The source archive does not contain game code or artwork. Public release: https://github.com/sungminparkecon/sungminparkecon.github.io/releases/tag/v0.20.0.
 
-Target: https://sungminparkecon.github.io/admiral/index.html
-Local deployment checkout: `/home/sungmin/Dropbox/sungminparkecon.github.io/admiral/`.
-The prepared ZIP is `~/Games/Admiral/dist/admiral-0.9.3-website.zip` with an adjacent
-SHA-256 file. `python3 tools/package_website.py` validates local references and
-refreshes the manifest and archive. Older ZIPs in `release/` are historical.
+## Screenshots and gameplay copy
 
-## Version and platform handling
+English is the default. Korean, Traditional Chinese and Japanese pages synchronize downloads, mechanics, captions and accessibility text. Static links remain usable without JavaScript. The mechanics section describes four-round wreckage costs, daytime visibility and observed-state computer play.
 
-`site-config.js` selects the personal website repository explicitly; `/admiral/`
-is a folder, not the public download repository. Linux and its sources use
-v0.9.3. Windows also uses v0.9.3, with its own filename, size and visible
-version label. JavaScript and static HTML agree, including when JS is disabled.
-Windows is built with Windows Python under Wine and uses Tk rendering.
-Mac downloads are separate Apple Silicon and Intel apps, built and checked on hosted macOS 15 runners. They use Tk and are ad-hoc signed, without Developer ID signing or Apple notarization.
+The gallery contains three unretouched 1920×1080 English native Linux GPU captures from 0.20.0: the normal Myeongnyang opening, turn-six Okpo wreckage after ordinary engine Auto Play, and an opening story card. Dev mode unlocks chapters only; ship positions, classes, ranks, fog, readiness and battle stats are unedited. No player saves were used. The screenshot provenance file records source images, hashes, renderer and camera. Originals and battle state records are preserved under ~/Games/Admiral/build/website-shots-0.20.0/. Older screenshots remain preserved but are not selected in the gallery.
 
-Linux compressed size is 811,238,511 bytes (811 MB); third-party sources are
-511,571,682 bytes (512 MB). Windows is 717,084,665 bytes (717 MB), from the current
-release inventory. Mac Apple Silicon is 716,744,777 bytes (717 MB), and Intel is 718,792,869 bytes (719 MB). These are decimal download sizes.
+## Verification and limits
 
-## Screenshots and copy
+Check all four languages at mobile and desktop widths, gallery selection and static/dynamic link parity. tools/package_website.py validates references and regenerates the manifest, website ZIP and checksum. Compare deployed files with the local manifest after Pages completes.
 
-English is the default. `ko.html`, `zh-Hant.html` and `ja.html` provide Korean, Traditional Chinese and Japanese. All four pages link to each other and declare their language alternatives. Keep metadata,
-accessibility text, captions and dynamic labels synchronized. No external fonts,
-analytics, cookies or runtime GitHub queries are used.
-
-The selected images are native 1920×1080 English Linux GPU captures of 0.9.3.
-Myeongnyang now shows the normal authored opening with normal fog; Dev mode only
-unlocks the chapter. It is a fresh chapter, not a carried veteran fleet. Okpo
-shows turn five after ordinary engine Auto Play; the story card is unmodified.
-No ship positions, classes, readiness or battle stats were edited for these shots.
-`assets/screenshot-provenance.json` records hashes, camera and renderer. Original
-PNGs and state records are in `~/Games/Admiral/build/website-shots-0.9.3/`.
-Older 0.7.0 images remain preserved, but are not selected by the gallery.
-
-Keep the approved title painting and font licence. Report provisional CPU/RAM
-requirements as targets, not measured minimums. Four GB free space provides
-extraction headroom; the Linux package contains about 1.11 GB of files. Physical
-Deck, native Windows hardware, physical Mac, clean-machine Linux and human campaign balance remain
-open. Source and prior packaged Linux validation are documented separately.
+Windows startup checks use Wine; Mac checks use hosted macOS runners. Macs use Tk and ad-hoc signatures without Apple notarization. Physical-device/controller/audio/suspend validation remains open. The release notes retain the known full-suite regression findings; package checks do not establish a clean gameplay suite or physical-device acceptance.
 
 ## Editorial style
 
