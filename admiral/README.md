@@ -6,6 +6,10 @@ Updated 2026-12-15 for Linux / Steam Deck, Windows, Apple Silicon Mac and Intel 
 
 site-config.js and the four static HTML pages use the same 0.20.0 filenames and decimal download sizes: Linux 901 MB (901,175,672 bytes), Windows 813 MB (812,570,093), Apple Silicon 812 MB (812,393,275), Intel Mac 814 MB (814,439,547), and Linux third-party sources 512 MB (511,571,684). The source archive does not contain game code or artwork. Public release: https://github.com/sungminparkecon/sungminparkecon.github.io/releases/tag/v0.20.0.
 
+## Historical battle summaries
+
+The four pages include nine concise historical summaries, in campaign order from Okpo (1592) to Noryang (1598), with links to Korean institutional historical accounts. Danghangpo is explicitly the second battle (1594); Chilcheonnyang identifies Won Gyun’s command while Yi was dismissed. Historical ship counts are not game roster counts. Summaries use years to avoid conflating lunar and Gregorian dates and do not quote disputed casualty totals. The section and navigation work without JavaScript.
+
 ## Screenshots and gameplay copy
 
 English is the default. Korean, Traditional Chinese and Japanese pages synchronize downloads, mechanics, captions and accessibility text. Static links remain usable without JavaScript. The strategy section explains broadside positioning, supporting fire, channels, boarding decisions and fleet preservation. Wreckage is one tactical consideration; numerical rules remain in the release notes and Battle Guide.
