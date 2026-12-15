@@ -59,24 +59,27 @@
     <p class="small">歡迎提供意見： <a href="mailto:sungminpark@ntu.edu.tw">sungminpark@ntu.edu.tw</a>。</p>
     <details class="requirements">
       <summary>電腦配備需求</summary>
-      <p id="requirements-note">以下為開發中的暫定配備目標。處理器與記憶體需求尚未在低階硬體上驗證。下表的處理器目標適用於 Windows 與 Linux；尚未確認最低可用的 Mac 機型。</p>
+      <p id="requirements-note">以下為 Windows 與 Linux 的暫定硬體需求。</p>
       <table aria-describedby="requirements-note">
         <thead><tr><th scope="col">項目</th><th scope="col">最低目標</th><th scope="col">建議目標</th></tr></thead>
         <tbody>
+          <tr><th scope="row">作業系統</th><td colspan="2">Windows 10/11（64 位元），或使用 X11 或 XWayland 的 x86-64 Linux</td></tr>
           <tr><th scope="row">處理器</th><td>雙核心 x86-64</td><td>較新款的四核心 x86-64</td></tr>
           <tr><th scope="row">記憶體</th><td>4 GB RAM</td><td>8 GB RAM</td></tr>
           <tr><th scope="row">儲存空間</th><td>4 GB 可用空間</td><td>SSD 上有 4 GB 可用空間</td></tr>
           <tr><th scope="row">顯示器</th><td>960 × 660 可用顯示區域</td><td>1920 × 1080</td></tr>
           <tr><th scope="row">顯示晶片</th><td>內建顯示晶片，可使用軟體繪圖</td><td>Linux 上的 OpenGL 硬體加速</td></tr>
+          <tr><th scope="row">輸入裝置</th><td colspan="2">滑鼠與鍵盤，或遊戲控制器</td></tr>
         </tbody>
       </table>
-      <p>開發目標為 Windows 10/11（64 位元）、Linux / Steam Deck（x86-64，X11 或 XWayland），以及 Mac（Apple Silicon 或 Intel）。Mac 版本已在雲端 macOS 15 環境中檢查。Windows 與 Mac 使用軟體繪圖。實體 Windows、Mac 與 Steam Deck 裝置的測試仍待完成。</p>
-      <p>可使用滑鼠與鍵盤，或遊戲控制器。遊戲已包含執行所需元件，可離線遊玩。</p>
+      <p>Mac 提供 Apple Silicon 與 Intel 版本。Mac 的最低硬體需求與 macOS 版本尚未確定。</p>
     </details>
     <p class="release-summary">可操作的教學關卡介紹航行與戰鬥。新增插畫與對話，呈現李舜臣參與龜船研製、朝廷衝突、復職與最後一戰。故事頁面可返回上一頁。隨機戰役加入更多出航陣形，並拓寬水道。</p>
     <details>
       <summary>安裝方式與製作說明</summary>
       <p>請完整解壓縮下載的檔案。Windows 請開啟 <strong>Admiral.exe</strong>；Linux 請執行 Admiral 資料夾中的 <strong>admiral</strong>。Mac 請選擇符合處理器的版本，解壓縮後開啟 <strong>Admiral.app</strong>。可使用滑鼠與鍵盤，或遊戲控制器操作。按 F11 可切換全螢幕與視窗模式。不需註冊帳號或連接網路。</p>
+      <p>套件已包含執行所需元件，無須另行安裝執行環境。</p>
+      <p>處理器與記憶體的目標配備尚未在低階硬體上驗證。Mac 版本已在雲端 macOS 15 環境中檢查。Windows 與 Mac 使用軟體繪圖。</p>
       <p>Windows 版本已透過 Wine 確認可啟動；兩種 Mac 版本已在雲端 Mac 通過啟動、內附素材與存檔檢查。Mac 應用程式未經 Apple 公證，首次開啟時可能遭 macOS 阻擋。實體裝置測試仍待完成。Linux 與 Steam Deck 使用同一個 x86-64 Linux 套件。</p>
       <p>遊戲包含九場歷史戰役，包括漆川梁的夜間撤離，另有隨機戰役，以及可獨立遊玩的快速戰鬥和大規模戰鬥。截圖為 Linux v0.9.3 的英文畫面。所有下載版本都包含相同的 0.19.0 遊戲內容與美術素材。</p>
       <p>本作為歷史題材的虛構作品，部分台詞引用歷史記載，其餘對話採戲劇化編寫。地圖、艦隊規模與規則皆為遊戲需要而改編。</p>

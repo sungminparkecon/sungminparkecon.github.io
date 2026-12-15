@@ -59,24 +59,27 @@
     <p class="small">Feedback is welcome at <a href="mailto:sungminpark@ntu.edu.tw">sungminpark@ntu.edu.tw</a>.</p>
     <details class="requirements">
       <summary>Computer requirements</summary>
-      <p id="requirements-note">Provisional targets while development continues. CPU and memory requirements have not yet been validated on low-end hardware. The CPU targets below apply to Windows and Linux; a minimum Mac model has not been established.</p>
+      <p id="requirements-note">Provisional hardware requirements for Windows and Linux.</p>
       <table aria-describedby="requirements-note">
         <thead><tr><th scope="col">Component</th><th scope="col">Minimum target</th><th scope="col">Recommended target</th></tr></thead>
         <tbody>
+          <tr><th scope="row">Operating system</th><td colspan="2">Windows 10/11 (64-bit), or Linux x86-64 with X11 or XWayland</td></tr>
           <tr><th scope="row">Processor</th><td>Dual-core x86-64</td><td>Modern quad-core x86-64</td></tr>
           <tr><th scope="row">Memory</th><td>4 GB RAM</td><td>8 GB RAM</td></tr>
           <tr><th scope="row">Storage</th><td>4 GB free space</td><td>4 GB free on an SSD</td></tr>
           <tr><th scope="row">Display</th><td>960 × 660 usable area</td><td>1920 × 1080</td></tr>
           <tr><th scope="row">Graphics</th><td>Integrated graphics; software fallback available</td><td>Hardware-accelerated OpenGL on Linux</td></tr>
+          <tr><th scope="row">Input</th><td colspan="2">Mouse and keyboard, or a controller</td></tr>
         </tbody>
       </table>
-      <p>Platform targets: Windows 10/11 (64-bit), Linux / Steam Deck (x86-64, X11 or XWayland), and Mac (Apple Silicon or Intel). Mac builds were checked on hosted macOS 15 systems. Windows and Mac use software rendering. Physical Windows, Mac and Steam Deck testing remains pending.</p>
-      <p>Mouse and keyboard or a controller. The packaged game includes its runtime and runs offline.</p>
+      <p>Mac downloads are available for Apple Silicon and Intel. Minimum Mac hardware and macOS requirements have not yet been established.</p>
     </details>
     <p class="release-summary">A playable tutorial introduces sailing and combat. Expanded painted stories follow Yi’s shipbuilding work, conflict at court, return to command and final battle. Story pages can be revisited with Previous. Random Campaign offers varied starting formations and wider passages.</p>
     <details>
       <summary>Installation &amp; project notes</summary>
       <p>Extract the full archive. On Windows, open <strong>Admiral.exe</strong>; on Linux, run <strong>admiral</strong> inside the Admiral folder. On Mac, choose the download for your processor, extract the archive and open <strong>Admiral.app</strong>. Play with a mouse and keyboard or a controller. Press F11 to switch between fullscreen and a window. No account or internet connection is required.</p>
+      <p>The package includes the runtime needed to play; no separate runtime installation is required.</p>
+      <p>CPU and memory targets have not yet been validated on low-end hardware. Mac builds were checked on hosted macOS 15 systems. Windows and Mac use software rendering.</p>
       <p>Windows startup was checked under Wine, and both Mac builds passed startup and bundled asset/save checks on hosted Macs. The Mac apps are not Apple-notarized, so macOS may block them when first opened. Physical device testing remains pending. Linux / Steam Deck uses the x86-64 Linux package.</p>
       <p>The game includes nine historical campaign battles, including the night escape at Chilcheonnyang, a Random Campaign, and standalone Quick and Epic battles. Screenshots show the English Linux v0.9.3 build. All downloads include the same 0.19.0 gameplay and artwork.</p>
       <p>This is historical fiction. Selected historical quotations appear alongside dramatized dialogue. Maps, fleet sizes and rules are adapted for play.</p>

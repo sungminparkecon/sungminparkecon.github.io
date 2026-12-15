@@ -59,24 +59,27 @@
     <p class="small">ご意見・不具合のご報告： <a href="mailto:sungminpark@ntu.edu.tw">sungminpark@ntu.edu.tw</a>。</p>
     <details class="requirements">
       <summary>動作環境</summary>
-      <p id="requirements-note">開発中の暫定的な目標です。CPUとメモリーの要件は、低性能の機器ではまだ検証していません。表のCPU目標はWindowsとLinux向けです。Macの最低対応機種は未確定です。</p>
+      <p id="requirements-note">WindowsとLinux向けの暫定的なハードウェア要件です。</p>
       <table aria-describedby="requirements-note">
         <thead><tr><th scope="col">項目</th><th scope="col">最低目標</th><th scope="col">推奨目標</th></tr></thead>
         <tbody>
+          <tr><th scope="row">OS</th><td colspan="2">Windows 10/11（64ビット）、またはX11かXWaylandを使用するx86-64 Linux</td></tr>
           <tr><th scope="row">CPU</th><td>デュアルコア x86-64</td><td>比較的新しいクアッドコア x86-64</td></tr>
           <tr><th scope="row">メモリー</th><td>4 GB RAM</td><td>8 GB RAM</td></tr>
           <tr><th scope="row">ストレージ</th><td>4 GBの空き容量</td><td>SSDに4 GBの空き容量</td></tr>
           <tr><th scope="row">画面</th><td>960 × 660の表示領域</td><td>1920 × 1080</td></tr>
           <tr><th scope="row">グラフィックス</th><td>内蔵グラフィックス、ソフトウェア描画にも対応</td><td>LinuxでのOpenGLハードウェアアクセラレーション</td></tr>
+          <tr><th scope="row">入力機器</th><td colspan="2">マウスとキーボード、またはコントローラー</td></tr>
         </tbody>
       </table>
-      <p>対象環境はWindows 10/11（64ビット）、Linux / Steam Deck（x86-64、X11またはXWayland）、Mac（Apple SiliconまたはIntel）です。Mac版はクラウド上のmacOS 15環境で確認しました。Windows版とMac版はソフトウェア描画を使用します。Windows、Mac、Steam Deckの実機テストは未完了です。</p>
-      <p>マウスとキーボード、またはコントローラーで操作できます。実行に必要な環境は同梱されており、オフラインで遊べます。</p>
+      <p>Mac版はApple Silicon用とIntel用を用意しています。Macの最低ハードウェア要件とmacOSの最低バージョンは未確定です。</p>
     </details>
     <p class="release-summary">実際に操作するチュートリアルで航行と戦闘を学べます。新しい絵と対話で、李舜臣の亀甲船開発、朝廷との対立、復職、最後の海戦を描きます。物語は「前へ」で読み返せます。ランダムキャンペーンでは出航時の陣形が増え、水路も広くなりました。</p>
     <details>
       <summary>インストールと制作について</summary>
       <p>ダウンロードしたファイルをすべて展開してください。Windowsでは <strong>Admiral.exe</strong>、LinuxではAdmiralフォルダー内の <strong>admiral</strong> を実行します。Macではプロセッサーに合う版を選び、展開して <strong>Admiral.app</strong> を開いてください。マウスとキーボード、またはコントローラーで操作できます。F11で全画面とウィンドウ表示を切り替えられます。アカウント登録やインターネット接続は不要です。</p>
+      <p>実行に必要な環境は同梱されており、別途インストールする必要はありません。</p>
+      <p>CPUとメモリーの目標要件は、低性能の機器ではまだ検証していません。Mac版はクラウド上のmacOS 15環境で確認しました。Windows版とMac版はソフトウェア描画を使用します。</p>
       <p>Windows版はWineで起動を確認し、両方のMac版はクラウド上のMacで起動、同梱素材、セーブ機能のチェックに合格しました。MacアプリはAppleの公証を受けていないため、初回起動時にmacOSがブロックする場合があります。実機テストは未完了です。LinuxとSteam Deckでは同じx86-64 Linuxパッケージを使用します。</p>
       <p>漆川梁の夜間脱出を含む9つの海戦をたどる歴史キャンペーン、ランダムキャンペーン、単独で遊べるクイックバトルと大規模バトルを収録しています。スクリーンショットはLinux v0.9.3の英語版です。すべてのダウンロードに同じ0.19.0のゲーム内容と画像が含まれます。</p>
       <p>本作は歴史を題材としたフィクションです。一部の台詞は史料から引用し、それ以外の対話は劇的に構成しています。地図、艦隊規模、ルールはゲーム向けに構成しています。</p>
