@@ -1,0 +1,260 @@
+{
+  "version": "0.22.0",
+  "method": "Unretouched native captures from the packaged Linux 0.22.0 bytecode and runtime, using Tk on an isolated Xvfb display at 1920\u00d71080. Four localized galleries. PNG originals retained and WebP delivery copies compressed.",
+  "script": "release/build-0.22.0/capture-website.py",
+  "files": [
+    {
+      "name": "06-myeongnyang-turn-1-zoom-0.8-en",
+      "version": "0.22.0",
+      "language": "en",
+      "packaged_game": "/home/sungmin/Games/Admiral/build/steam-deck/Admiral/game",
+      "scenario": "myeongnyang",
+      "turn": 1,
+      "zoom": 0.7895895895895896,
+      "camera": [
+        9.664664664664665,
+        13.957997287628361
+      ],
+      "renderer": "Packaged Tk canvas on isolated Xvfb display",
+      "sha256": "e7d46e7890e7aac77f403aeacb7a8f8c2055ed2ddae620f83105118883965a8d",
+      "file": "myeongnyang-0.22.0-en.png",
+      "capture_source": "/home/sungmin/Games/Admiral/build/website-shots-0.22.0/06-myeongnyang-turn-1-zoom-0.8-en.png",
+      "webp_sha256": "3e0408b83907b47c2e110c691aef06df67c77c84b1d81643cf3e9aa34299790b",
+      "staging": "Normal authored deployment, fog and rules. Okpo advanced through legal Auto Play and enemy turns; wreckage arose from combat. Dev mode unlocks missions. Only camera, zoom and selection were framed. Isolated saves; no player save used.",
+      "state_source": "/home/sungmin/Games/Admiral/build/website-shots-0.22.0/06-myeongnyang-turn-1-zoom-0.8-en.state.json",
+      "state_sha256": "b31841d0afd5bc96763c9c8d437b17c28ed64a0455326a5d784f8d8454e7ce10"
+    },
+    {
+      "name": "03-okpo-wreckage-turn-6-en",
+      "version": "0.22.0",
+      "language": "en",
+      "packaged_game": "/home/sungmin/Games/Admiral/build/steam-deck/Admiral/game",
+      "scenario": "fleet",
+      "turn": 6,
+      "zoom": 1.3005005005005006,
+      "camera": [
+        5.785385385385386,
+        8.420964360990418
+      ],
+      "renderer": "Packaged Tk canvas on isolated Xvfb display",
+      "sha256": "3b0906bbc8281b487ebc5fef5980e409f2b1b88cb2d565c975ef1c6d930a1479",
+      "file": "okpo-0.22.0-en.png",
+      "capture_source": "/home/sungmin/Games/Admiral/build/website-shots-0.22.0/03-okpo-wreckage-turn-6-en.png",
+      "webp_sha256": "311a807d7ceea2ff99ee8ffa30add5d0796df64352d602e41b16aaebf76e088e",
+      "staging": "Normal authored deployment, fog and rules. Okpo advanced through legal Auto Play and enemy turns; wreckage arose from combat. Dev mode unlocks missions. Only camera, zoom and selection were framed. Isolated saves; no player save used.",
+      "state_source": "/home/sungmin/Games/Admiral/build/website-shots-0.22.0/03-okpo-wreckage-turn-6-en.state.json",
+      "state_sha256": "544197a82338f70d775b91574145cbecf314532c2b0a4edc04dc9acee521e141"
+    },
+    {
+      "name": "02-okpo-story-en",
+      "version": "0.22.0",
+      "language": "en",
+      "packaged_game": "/home/sungmin/Games/Admiral/build/steam-deck/Admiral/game",
+      "scenario": "fleet",
+      "turn": 1,
+      "zoom": 0.6502502502502503,
+      "camera": [
+        5.483703703703703,
+        4.413888729849739
+      ],
+      "renderer": "Packaged Tk canvas on isolated Xvfb display",
+      "sha256": "2b45113d0549f7df6ef28b4a1b196b3ffe93a6cfe422eae05307a7d656a208b0",
+      "file": "story-0.22.0-en.png",
+      "capture_source": "/home/sungmin/Games/Admiral/build/website-shots-0.22.0/02-okpo-story-en.png",
+      "webp_sha256": "3a3190d481a5b6c09e89e9876b8bf59ff1f6bfe6bbb52b1a8ff16817bee2af7d",
+      "staging": "Normal authored deployment, fog and rules. Okpo advanced through legal Auto Play and enemy turns; wreckage arose from combat. Dev mode unlocks missions. Only camera, zoom and selection were framed. Isolated saves; no player save used.",
+      "state_source": "/home/sungmin/Games/Admiral/build/website-shots-0.22.0/02-okpo-story-en.state.json",
+      "state_sha256": "f024db8ea1a0f219f03ae86fc3431151a56fd7832470dd3e82bfbdcc4edf7531"
+    },
+    {
+      "name": "06-myeongnyang-turn-1-zoom-0.8-ko",
+      "version": "0.22.0",
+      "language": "ko",
+      "packaged_game": "/home/sungmin/Games/Admiral/build/steam-deck/Admiral/game",
+      "scenario": "myeongnyang",
+      "turn": 1,
+      "zoom": 0.7895895895895896,
+      "camera": [
+        9.664664664664665,
+        13.957997287628361
+      ],
+      "renderer": "Packaged Tk canvas on isolated Xvfb display",
+      "sha256": "0a404774568813004e5f24864a35bafcbf242623ded9724873fe3b45b12dcb87",
+      "file": "myeongnyang-0.22.0-ko.png",
+      "capture_source": "/home/sungmin/Games/Admiral/build/website-shots-0.22.0/06-myeongnyang-turn-1-zoom-0.8-ko.png",
+      "webp_sha256": "cff5b86cc96835da4a52558cb1627faafe81e6c3040f09e68fd9fd78311b1331",
+      "staging": "Normal authored deployment, fog and rules. Okpo advanced through legal Auto Play and enemy turns; wreckage arose from combat. Dev mode unlocks missions. Only camera, zoom and selection were framed. Isolated saves; no player save used.",
+      "state_source": "/home/sungmin/Games/Admiral/build/website-shots-0.22.0/06-myeongnyang-turn-1-zoom-0.8-ko.state.json",
+      "state_sha256": "b31841d0afd5bc96763c9c8d437b17c28ed64a0455326a5d784f8d8454e7ce10"
+    },
+    {
+      "name": "03-okpo-wreckage-turn-6-ko",
+      "version": "0.22.0",
+      "language": "ko",
+      "packaged_game": "/home/sungmin/Games/Admiral/build/steam-deck/Admiral/game",
+      "scenario": "fleet",
+      "turn": 6,
+      "zoom": 1.3005005005005006,
+      "camera": [
+        5.785385385385386,
+        8.420964360990418
+      ],
+      "renderer": "Packaged Tk canvas on isolated Xvfb display",
+      "sha256": "2065d0700d2518eecdb0966955cc2e9de84cc422fd925e5f8dc80e75dbf3298d",
+      "file": "okpo-0.22.0-ko.png",
+      "capture_source": "/home/sungmin/Games/Admiral/build/website-shots-0.22.0/03-okpo-wreckage-turn-6-ko.png",
+      "webp_sha256": "666eefc5a3962809db9bd28598a6cfcf3d400f5d1ecd07bce75524e89078fc59",
+      "staging": "Normal authored deployment, fog and rules. Okpo advanced through legal Auto Play and enemy turns; wreckage arose from combat. Dev mode unlocks missions. Only camera, zoom and selection were framed. Isolated saves; no player save used.",
+      "state_source": "/home/sungmin/Games/Admiral/build/website-shots-0.22.0/03-okpo-wreckage-turn-6-ko.state.json",
+      "state_sha256": "544197a82338f70d775b91574145cbecf314532c2b0a4edc04dc9acee521e141"
+    },
+    {
+      "name": "02-okpo-story-ko",
+      "version": "0.22.0",
+      "language": "ko",
+      "packaged_game": "/home/sungmin/Games/Admiral/build/steam-deck/Admiral/game",
+      "scenario": "fleet",
+      "turn": 1,
+      "zoom": 0.6502502502502503,
+      "camera": [
+        5.483703703703703,
+        4.413888729849739
+      ],
+      "renderer": "Packaged Tk canvas on isolated Xvfb display",
+      "sha256": "fe676b386e51194627ff02fffa8990c1f3f5eaedc62331c0c944a6e6cc9ae21a",
+      "file": "story-0.22.0-ko.png",
+      "capture_source": "/home/sungmin/Games/Admiral/build/website-shots-0.22.0/02-okpo-story-ko.png",
+      "webp_sha256": "f1db5164f7a646a2756fc4c174d3d935ea846aca82a89d7f9c3275ceb3a3ae47",
+      "staging": "Normal authored deployment, fog and rules. Okpo advanced through legal Auto Play and enemy turns; wreckage arose from combat. Dev mode unlocks missions. Only camera, zoom and selection were framed. Isolated saves; no player save used.",
+      "state_source": "/home/sungmin/Games/Admiral/build/website-shots-0.22.0/02-okpo-story-ko.state.json",
+      "state_sha256": "f024db8ea1a0f219f03ae86fc3431151a56fd7832470dd3e82bfbdcc4edf7531"
+    },
+    {
+      "name": "06-myeongnyang-turn-1-zoom-0.8-zh_TW",
+      "version": "0.22.0",
+      "language": "zh_TW",
+      "packaged_game": "/home/sungmin/Games/Admiral/build/steam-deck/Admiral/game",
+      "scenario": "myeongnyang",
+      "turn": 1,
+      "zoom": 0.7895895895895896,
+      "camera": [
+        9.664664664664665,
+        13.957997287628361
+      ],
+      "renderer": "Packaged Tk canvas on isolated Xvfb display",
+      "sha256": "11175663f311d695c721df8d58899bc722b46b68ef8e40b3988ac7e8d03b6c6b",
+      "file": "myeongnyang-0.22.0-zh_TW.png",
+      "capture_source": "/home/sungmin/Games/Admiral/build/website-shots-0.22.0/06-myeongnyang-turn-1-zoom-0.8-zh_TW.png",
+      "webp_sha256": "54c29628efb3430261be8bce55383ecd450732d5a1a9aa12d6aef6283d128222",
+      "staging": "Normal authored deployment, fog and rules. Okpo advanced through legal Auto Play and enemy turns; wreckage arose from combat. Dev mode unlocks missions. Only camera, zoom and selection were framed. Isolated saves; no player save used.",
+      "state_source": "/home/sungmin/Games/Admiral/build/website-shots-0.22.0/06-myeongnyang-turn-1-zoom-0.8-zh_TW.state.json",
+      "state_sha256": "b31841d0afd5bc96763c9c8d437b17c28ed64a0455326a5d784f8d8454e7ce10"
+    },
+    {
+      "name": "03-okpo-wreckage-turn-6-zh_TW",
+      "version": "0.22.0",
+      "language": "zh_TW",
+      "packaged_game": "/home/sungmin/Games/Admiral/build/steam-deck/Admiral/game",
+      "scenario": "fleet",
+      "turn": 6,
+      "zoom": 1.3005005005005006,
+      "camera": [
+        5.785385385385386,
+        8.420964360990418
+      ],
+      "renderer": "Packaged Tk canvas on isolated Xvfb display",
+      "sha256": "a43908d10639ab63b4834ed2109c7017de2fc23f3a2dd5c5f9cdac4616494018",
+      "file": "okpo-0.22.0-zh_TW.png",
+      "capture_source": "/home/sungmin/Games/Admiral/build/website-shots-0.22.0/03-okpo-wreckage-turn-6-zh_TW.png",
+      "webp_sha256": "588df330743a21f8f801b4508b2506ca897cfb95602a3cdffa86d56c14bad8a9",
+      "staging": "Normal authored deployment, fog and rules. Okpo advanced through legal Auto Play and enemy turns; wreckage arose from combat. Dev mode unlocks missions. Only camera, zoom and selection were framed. Isolated saves; no player save used.",
+      "state_source": "/home/sungmin/Games/Admiral/build/website-shots-0.22.0/03-okpo-wreckage-turn-6-zh_TW.state.json",
+      "state_sha256": "544197a82338f70d775b91574145cbecf314532c2b0a4edc04dc9acee521e141"
+    },
+    {
+      "name": "02-okpo-story-zh_TW",
+      "version": "0.22.0",
+      "language": "zh_TW",
+      "packaged_game": "/home/sungmin/Games/Admiral/build/steam-deck/Admiral/game",
+      "scenario": "fleet",
+      "turn": 1,
+      "zoom": 0.6502502502502503,
+      "camera": [
+        5.483703703703703,
+        4.413888729849739
+      ],
+      "renderer": "Packaged Tk canvas on isolated Xvfb display",
+      "sha256": "9399a8dec7c7a7d57947f1f58cfd82da4648af0a73c5476a8f7e19a13628a80d",
+      "file": "story-0.22.0-zh_TW.png",
+      "capture_source": "/home/sungmin/Games/Admiral/build/website-shots-0.22.0/02-okpo-story-zh_TW.png",
+      "webp_sha256": "0db62afd3bd9327a663e76550ac2e812d734e8a4c82ea707600beb62f9015867",
+      "staging": "Normal authored deployment, fog and rules. Okpo advanced through legal Auto Play and enemy turns; wreckage arose from combat. Dev mode unlocks missions. Only camera, zoom and selection were framed. Isolated saves; no player save used.",
+      "state_source": "/home/sungmin/Games/Admiral/build/website-shots-0.22.0/02-okpo-story-zh_TW.state.json",
+      "state_sha256": "f024db8ea1a0f219f03ae86fc3431151a56fd7832470dd3e82bfbdcc4edf7531"
+    },
+    {
+      "name": "06-myeongnyang-turn-1-zoom-0.8-ja",
+      "version": "0.22.0",
+      "language": "ja",
+      "packaged_game": "/home/sungmin/Games/Admiral/build/steam-deck/Admiral/game",
+      "scenario": "myeongnyang",
+      "turn": 1,
+      "zoom": 0.7895895895895896,
+      "camera": [
+        9.664664664664665,
+        13.957997287628361
+      ],
+      "renderer": "Packaged Tk canvas on isolated Xvfb display",
+      "sha256": "b376876ff9d80c115eecfd2bf283f69ca76310f9cc3522232f3ef2cb22552f9a",
+      "file": "myeongnyang-0.22.0-ja.png",
+      "capture_source": "/home/sungmin/Games/Admiral/build/website-shots-0.22.0/06-myeongnyang-turn-1-zoom-0.8-ja.png",
+      "webp_sha256": "18c32a837e1cb25ab0a3ceb29ea761721a7e9e7dd8d68f1d345a3b85b606f4fc",
+      "staging": "Normal authored deployment, fog and rules. Okpo advanced through legal Auto Play and enemy turns; wreckage arose from combat. Dev mode unlocks missions. Only camera, zoom and selection were framed. Isolated saves; no player save used.",
+      "state_source": "/home/sungmin/Games/Admiral/build/website-shots-0.22.0/06-myeongnyang-turn-1-zoom-0.8-ja.state.json",
+      "state_sha256": "b31841d0afd5bc96763c9c8d437b17c28ed64a0455326a5d784f8d8454e7ce10"
+    },
+    {
+      "name": "03-okpo-wreckage-turn-6-ja",
+      "version": "0.22.0",
+      "language": "ja",
+      "packaged_game": "/home/sungmin/Games/Admiral/build/steam-deck/Admiral/game",
+      "scenario": "fleet",
+      "turn": 6,
+      "zoom": 1.3005005005005006,
+      "camera": [
+        5.785385385385386,
+        8.420964360990418
+      ],
+      "renderer": "Packaged Tk canvas on isolated Xvfb display",
+      "sha256": "4f7746068e26a0f4e4508ace24f2256d353b43f543de2f31f58ef86f6a68df8a",
+      "file": "okpo-0.22.0-ja.png",
+      "capture_source": "/home/sungmin/Games/Admiral/build/website-shots-0.22.0/03-okpo-wreckage-turn-6-ja.png",
+      "webp_sha256": "7676d02d019cf2eb7e0725f766ecbe2f15e644c11e7a43d03bd83c9776bab7b3",
+      "staging": "Normal authored deployment, fog and rules. Okpo advanced through legal Auto Play and enemy turns; wreckage arose from combat. Dev mode unlocks missions. Only camera, zoom and selection were framed. Isolated saves; no player save used.",
+      "state_source": "/home/sungmin/Games/Admiral/build/website-shots-0.22.0/03-okpo-wreckage-turn-6-ja.state.json",
+      "state_sha256": "544197a82338f70d775b91574145cbecf314532c2b0a4edc04dc9acee521e141"
+    },
+    {
+      "name": "02-okpo-story-ja",
+      "version": "0.22.0",
+      "language": "ja",
+      "packaged_game": "/home/sungmin/Games/Admiral/build/steam-deck/Admiral/game",
+      "scenario": "fleet",
+      "turn": 1,
+      "zoom": 0.6502502502502503,
+      "camera": [
+        5.483703703703703,
+        4.413888729849739
+      ],
+      "renderer": "Packaged Tk canvas on isolated Xvfb display",
+      "sha256": "85ea222e8216b965ff1b5adf15a66de6ebfe1637bbb05f575f84130203f2f0bd",
+      "file": "story-0.22.0-ja.png",
+      "capture_source": "/home/sungmin/Games/Admiral/build/website-shots-0.22.0/02-okpo-story-ja.png",
+      "webp_sha256": "28ba378145f9d359e3858fd4c953ec02cc75e4f24a1b1bb8f77d2d7e0418f7fd",
+      "staging": "Normal authored deployment, fog and rules. Okpo advanced through legal Auto Play and enemy turns; wreckage arose from combat. Dev mode unlocks missions. Only camera, zoom and selection were framed. Isolated saves; no player save used.",
+      "state_source": "/home/sungmin/Games/Admiral/build/website-shots-0.22.0/02-okpo-story-ja.state.json",
+      "state_sha256": "f024db8ea1a0f219f03ae86fc3431151a56fd7832470dd3e82bfbdcc4edf7531"
+    }
+  ],
+  "capture_script_sha256": "a1e67ed89413d842746cc33e2dacb83ec521a90d13697606c628183595c88b90"
+}

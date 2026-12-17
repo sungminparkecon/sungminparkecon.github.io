@@ -23,7 +23,7 @@ html:lang(ko) body{word-break:keep-all;overflow-wrap:break-word}
 .title-art{display:block;width:100%;height:auto;margin-top:42px}
 .gallery-section{padding-top:64px}.showcase img{display:block;width:100%;height:auto}.showcase a{display:block}
 figcaption{font-size:13px;color:#526057;margin:12px 0 20px}
-.thumbnails{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.thumbnails{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
 .thumbnails button{padding:0 0 8px;border:0;border-bottom:2px solid transparent;background:none;color:#526057;text-align:left;font:13px/1.5 system-ui;cursor:pointer}
 .thumbnails img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;margin-bottom:8px}
 .thumbnails button[aria-pressed=true]{border-color:#25483e;color:#253c35}.thumbnails button:hover{color:#99583d}
@@ -35,7 +35,7 @@ figcaption{font-size:13px;color:#526057;margin:12px 0 20px}
 .small{font-size:13px}
 details{border-top:1px solid #d2d4c8;margin-top:32px;padding-top:20px;color:#526057;font-size:14px}summary{cursor:pointer;color:#253c35;min-height:32px}details p{margin-top:16px;max-width:740px}
 footer{border-top:1px solid #d2d4c8;padding-block:24px 36px;font-size:12px;color:#526057}
-@media(max-width:600px){.intro{padding-top:28px}h1 br{display:none}.lead{font-size:18px}.title-art{margin-top:30px}.gallery-section,.download-section{padding-top:44px}.thumbnails{gap:10px}.thumbnails button{font-size:12px}.downloads{flex-direction:column}.button{width:100%}.wordmark{font-size:21px}.wordmark span{font-size:16px}}
+@media(max-width:600px){.intro{padding-top:28px}h1 br{display:none}.lead{font-size:18px}.title-art{margin-top:30px}.gallery-section,.download-section{padding-top:44px}.thumbnails{grid-template-columns:repeat(2,1fr);gap:10px}.thumbnails button{font-size:12px}.downloads{flex-direction:column}.button{width:100%}.wordmark{font-size:21px}.wordmark span{font-size:16px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
 .requirements table{width:100%;border-collapse:collapse;table-layout:fixed;margin-top:20px;font-size:14px;line-height:1.6;text-align:left}.requirements th,.requirements td{padding:12px 14px 12px 0;border-bottom:1px solid #d2d4c8;vertical-align:top;overflow-wrap:break-word}.requirements th{font-weight:600;color:#253c35}.requirements th:first-child{width:24%}@media(max-width:600px){.requirements table{font-size:12px}.requirements th,.requirements td{padding-right:8px}.requirements th:first-child{width:26%}}
