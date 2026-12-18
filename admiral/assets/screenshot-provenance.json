@@ -4,25 +4,25 @@
   "script": "release/build-0.25.0/capture-website.py",
   "files": [
     {
-      "name": "06-myeongnyang-turn-2-zoom-0.8-en",
+      "name": "06-myeongnyang-turn-2-zoom-1.0-en",
       "version": "0.25.0",
       "language": "en",
       "packaged_game": "/home/sungmin/Games/Admiral/build/steam-deck/Admiral/game",
       "scenario": "myeongnyang",
       "turn": 2,
-      "zoom": 0.7895895895895896,
+      "zoom": 1.0218218218218218,
       "camera": [
-        10.664664664664665,
-        15.457997287628361
+        10.065065065065065,
+        12.881867883940615
       ],
       "renderer": "Packaged Tk canvas on isolated Xvfb display",
-      "sha256": "6cfdff43691a67483b4e21bd36ce5bef9d08380d3d865dbbc889ff51a27e0311",
+      "sha256": "94e4c15ef35ee6438dedc3aba7cc8af5108bbacc41b832a6234f5ea89be17531",
       "file": "myeongnyang-0.25.0-en.png",
-      "capture_source": "/home/sungmin/Games/Admiral/build/website-shots-0.25.0/06-myeongnyang-turn-2-zoom-0.8-en.png",
-      "webp_sha256": "035ca131ded62b88a6a2fa2c456f8ce5aae5abdc0495bb8a1e6b54b6080896df",
-      "state_source": "/home/sungmin/Games/Admiral/build/website-shots-0.25.0/06-myeongnyang-turn-2-zoom-0.8-en.state.json",
+      "capture_source": "/home/sungmin/Games/Admiral/build/website-shots-0.25.0/06-myeongnyang-turn-2-zoom-1.0-en.png",
+      "webp_sha256": "a456585030fc00be905853d81b253d1f45c178d78bf4b131870d5d20c6f24bc1",
+      "state_source": "/home/sungmin/Games/Admiral/build/website-shots-0.25.0/06-myeongnyang-turn-2-zoom-1.0-en.state.json",
       "state_sha256": "0898596c18987e95b5ca18c7728206bd8a9dd4e46d0aecaaffb3dcb29f9d798d",
-      "staging": "Normal authored deployment, fog and rules. Okpo and Myeongnyang (one turn, to the first whirlpool) advanced through legal Auto Play and enemy turns. Only camera, zoom, selection and menu state were framed; no player save used."
+      "staging": "Normal authored deployment, fog and rules. Okpo and Myeongnyang (one turn, to the first whirlpool) advanced through legal Auto Play and enemy turns. Only camera, zoom, selection and menu state were framed; no player save used. Recaptured centred on the whirlpool at 100% zoom (Tk atlas step 102%)."
     },
     {
       "name": "03-okpo-wreckage-turn-6-en",
@@ -88,25 +88,25 @@
       "staging": "Normal authored deployment, fog and rules. Okpo and Myeongnyang (one turn, to the first whirlpool) advanced through legal Auto Play and enemy turns. Only camera, zoom, selection and menu state were framed; no player save used."
     },
     {
-      "name": "06-myeongnyang-turn-2-zoom-0.8-ko",
+      "name": "06-myeongnyang-turn-2-zoom-1.0-ko",
       "version": "0.25.0",
       "language": "ko",
       "packaged_game": "/home/sungmin/Games/Admiral/build/steam-deck/Admiral/game",
       "scenario": "myeongnyang",
       "turn": 2,
-      "zoom": 0.7895895895895896,
+      "zoom": 1.0218218218218218,
       "camera": [
-        10.664664664664665,
-        15.457997287628361
+        10.065065065065065,
+        12.881867883940615
       ],
       "renderer": "Packaged Tk canvas on isolated Xvfb display",
-      "sha256": "80f47baecdc6b2662aa9e5518782f95db627c38c1a617073be834972b7d62831",
+      "sha256": "10baac6e34c353e003777bb3636f1be5b8a491f986e56099f0ac14950e85b0ef",
       "file": "myeongnyang-0.25.0-ko.png",
-      "capture_source": "/home/sungmin/Games/Admiral/build/website-shots-0.25.0/06-myeongnyang-turn-2-zoom-0.8-ko.png",
-      "webp_sha256": "ab7f99c9f305820a028072a8dbad52b647541a846848d766fcb2901657718bfa",
-      "state_source": "/home/sungmin/Games/Admiral/build/website-shots-0.25.0/06-myeongnyang-turn-2-zoom-0.8-ko.state.json",
+      "capture_source": "/home/sungmin/Games/Admiral/build/website-shots-0.25.0/06-myeongnyang-turn-2-zoom-1.0-ko.png",
+      "webp_sha256": "99d70aafd80b4ddc0bdbdfa8349aed72024e33802715233973df11a21d247977",
+      "state_source": "/home/sungmin/Games/Admiral/build/website-shots-0.25.0/06-myeongnyang-turn-2-zoom-1.0-ko.state.json",
       "state_sha256": "0898596c18987e95b5ca18c7728206bd8a9dd4e46d0aecaaffb3dcb29f9d798d",
-      "staging": "Normal authored deployment, fog and rules. Okpo and Myeongnyang (one turn, to the first whirlpool) advanced through legal Auto Play and enemy turns. Only camera, zoom, selection and menu state were framed; no player save used."
+      "staging": "Normal authored deployment, fog and rules. Okpo and Myeongnyang (one turn, to the first whirlpool) advanced through legal Auto Play and enemy turns. Only camera, zoom, selection and menu state were framed; no player save used. Recaptured centred on the whirlpool at 100% zoom (Tk atlas step 102%)."
     },
     {
       "name": "03-okpo-wreckage-turn-6-ko",
@@ -172,25 +172,25 @@
       "staging": "Normal authored deployment, fog and rules. Okpo and Myeongnyang (one turn, to the first whirlpool) advanced through legal Auto Play and enemy turns. Only camera, zoom, selection and menu state were framed; no player save used."
     },
     {
-      "name": "06-myeongnyang-turn-2-zoom-0.8-zh_TW",
+      "name": "06-myeongnyang-turn-2-zoom-1.0-zh_TW",
       "version": "0.25.0",
       "language": "zh_TW",
       "packaged_game": "/home/sungmin/Games/Admiral/build/steam-deck/Admiral/game",
       "scenario": "myeongnyang",
       "turn": 2,
-      "zoom": 0.7895895895895896,
+      "zoom": 1.0218218218218218,
       "camera": [
-        10.664664664664665,
-        15.457997287628361
+        10.065065065065065,
+        12.881867883940615
       ],
       "renderer": "Packaged Tk canvas on isolated Xvfb display",
-      "sha256": "0635cc42bc06430ebb3bef7716e56c0bea2b48c3fb706a85a8aca400c9baa3bb",
+      "sha256": "b0cbb4b5165455484ebf523c893b360955e6704fc4063da4ee72d386e676ecea",
       "file": "myeongnyang-0.25.0-zh_TW.png",
-      "capture_source": "/home/sungmin/Games/Admiral/build/website-shots-0.25.0/06-myeongnyang-turn-2-zoom-0.8-zh_TW.png",
-      "webp_sha256": "31991ccaf5e5ad44a32c327592a4adcc0e3a24bd12c6c8cdb6fbe5ae095d3a56",
-      "state_source": "/home/sungmin/Games/Admiral/build/website-shots-0.25.0/06-myeongnyang-turn-2-zoom-0.8-zh_TW.state.json",
+      "capture_source": "/home/sungmin/Games/Admiral/build/website-shots-0.25.0/06-myeongnyang-turn-2-zoom-1.0-zh_TW.png",
+      "webp_sha256": "eec8d2329a74557d531fbc207b5bfc77a3b7ebe12542e077cfa0db54480287a6",
+      "state_source": "/home/sungmin/Games/Admiral/build/website-shots-0.25.0/06-myeongnyang-turn-2-zoom-1.0-zh_TW.state.json",
       "state_sha256": "0898596c18987e95b5ca18c7728206bd8a9dd4e46d0aecaaffb3dcb29f9d798d",
-      "staging": "Normal authored deployment, fog and rules. Okpo and Myeongnyang (one turn, to the first whirlpool) advanced through legal Auto Play and enemy turns. Only camera, zoom, selection and menu state were framed; no player save used."
+      "staging": "Normal authored deployment, fog and rules. Okpo and Myeongnyang (one turn, to the first whirlpool) advanced through legal Auto Play and enemy turns. Only camera, zoom, selection and menu state were framed; no player save used. Recaptured centred on the whirlpool at 100% zoom (Tk atlas step 102%)."
     },
     {
       "name": "03-okpo-wreckage-turn-6-zh_TW",
@@ -256,25 +256,25 @@
       "staging": "Normal authored deployment, fog and rules. Okpo and Myeongnyang (one turn, to the first whirlpool) advanced through legal Auto Play and enemy turns. Only camera, zoom, selection and menu state were framed; no player save used."
     },
     {
-      "name": "06-myeongnyang-turn-2-zoom-0.8-ja",
+      "name": "06-myeongnyang-turn-2-zoom-1.0-ja",
       "version": "0.25.0",
       "language": "ja",
       "packaged_game": "/home/sungmin/Games/Admiral/build/steam-deck/Admiral/game",
       "scenario": "myeongnyang",
       "turn": 2,
-      "zoom": 0.7895895895895896,
+      "zoom": 1.0218218218218218,
       "camera": [
-        10.664664664664665,
-        15.457997287628361
+        10.065065065065065,
+        12.881867883940615
       ],
       "renderer": "Packaged Tk canvas on isolated Xvfb display",
-      "sha256": "748803e07b2b2a1c1933e1753913245ea2add5b696817aac010ce8bba8ee20ea",
+      "sha256": "6abef6755eda097b7f446e7d56c2158f10860a5b78e03ee9846016d681b7d5b1",
       "file": "myeongnyang-0.25.0-ja.png",
-      "capture_source": "/home/sungmin/Games/Admiral/build/website-shots-0.25.0/06-myeongnyang-turn-2-zoom-0.8-ja.png",
-      "webp_sha256": "bfcd7084aea46e67742c04705cb4b12d6d6c364b2f58d1a602a084ef4071810b",
-      "state_source": "/home/sungmin/Games/Admiral/build/website-shots-0.25.0/06-myeongnyang-turn-2-zoom-0.8-ja.state.json",
+      "capture_source": "/home/sungmin/Games/Admiral/build/website-shots-0.25.0/06-myeongnyang-turn-2-zoom-1.0-ja.png",
+      "webp_sha256": "6655ba2bf6d6ffda355b0aaad6befeaf62373d0ca1d9705c0dfe4408bdf80f0d",
+      "state_source": "/home/sungmin/Games/Admiral/build/website-shots-0.25.0/06-myeongnyang-turn-2-zoom-1.0-ja.state.json",
       "state_sha256": "0898596c18987e95b5ca18c7728206bd8a9dd4e46d0aecaaffb3dcb29f9d798d",
-      "staging": "Normal authored deployment, fog and rules. Okpo and Myeongnyang (one turn, to the first whirlpool) advanced through legal Auto Play and enemy turns. Only camera, zoom, selection and menu state were framed; no player save used."
+      "staging": "Normal authored deployment, fog and rules. Okpo and Myeongnyang (one turn, to the first whirlpool) advanced through legal Auto Play and enemy turns. Only camera, zoom, selection and menu state were framed; no player save used. Recaptured centred on the whirlpool at 100% zoom (Tk atlas step 102%)."
     },
     {
       "name": "03-okpo-wreckage-turn-6-ja",
