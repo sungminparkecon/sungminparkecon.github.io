@@ -1,0 +1,343 @@
+{
+  "version": "0.24.0",
+  "method": "Unretouched native captures from packaged Linux 0.24.0 bytecode and runtime, Tk on Xvfb at 1920\u00d71080. Four localized galleries, retained PNG originals and compressed WebP copies.",
+  "script": "release/build-0.24.0/capture-website.py",
+  "files": [
+    {
+      "name": "06-myeongnyang-turn-1-zoom-0.8-en",
+      "version": "0.24.0",
+      "language": "en",
+      "packaged_game": "/home/sungmin/Games/Admiral/build/steam-deck/Admiral/game",
+      "scenario": "myeongnyang",
+      "turn": 1,
+      "zoom": 0.7895895895895896,
+      "camera": [
+        9.664664664664665,
+        13.957997287628361
+      ],
+      "renderer": "Packaged Tk canvas on isolated Xvfb display",
+      "sha256": "03eb4f88c01a7e629fb60bd4a23bd7574d4c6f2113f7ca086db17f8017d95ec5",
+      "file": "myeongnyang-0.24.0-en.png",
+      "capture_source": "/home/sungmin/Games/Admiral/build/website-shots-0.24.0/06-myeongnyang-turn-1-zoom-0.8-en.png",
+      "webp_sha256": "e5b9ae54a4ff42dc078a16a9b324cb2eb31f84307885af164302a35a72f68cb0",
+      "state_source": "/home/sungmin/Games/Admiral/build/website-shots-0.24.0/06-myeongnyang-turn-1-zoom-0.8-en.state.json",
+      "state_sha256": "e2916ad5931f45046bcd9ca540dfa3e109a26eed8638dd4f455f47d761646e2a",
+      "staging": "Normal authored deployment, fog and rules. Okpo advanced through legal Auto Play and enemy turns. Only camera, zoom, selection and menu state were framed; no player save used."
+    },
+    {
+      "name": "03-okpo-wreckage-turn-6-en",
+      "version": "0.24.0",
+      "language": "en",
+      "packaged_game": "/home/sungmin/Games/Admiral/build/steam-deck/Admiral/game",
+      "scenario": "fleet",
+      "turn": 6,
+      "zoom": 1.3005005005005006,
+      "camera": [
+        5.785385385385386,
+        8.420964360990418
+      ],
+      "renderer": "Packaged Tk canvas on isolated Xvfb display",
+      "sha256": "fdcc7451a290e80abffd308f2d687edb89eb60e31b27087ab1b1c5ae08c2d32a",
+      "file": "okpo-0.24.0-en.png",
+      "capture_source": "/home/sungmin/Games/Admiral/build/website-shots-0.24.0/03-okpo-wreckage-turn-6-en.png",
+      "webp_sha256": "4ff96896f9ff0b86741bbfa2affaec795a94e13aa825f8213ffbd3ad9908e85c",
+      "state_source": "/home/sungmin/Games/Admiral/build/website-shots-0.24.0/03-okpo-wreckage-turn-6-en.state.json",
+      "state_sha256": "4a6f7538b2c015a85458b3f9a87377b26fecd28b7a3fa11869cfda52bed8acf3",
+      "staging": "Normal authored deployment, fog and rules. Okpo advanced through legal Auto Play and enemy turns. Only camera, zoom, selection and menu state were framed; no player save used."
+    },
+    {
+      "name": "02-okpo-story-en",
+      "version": "0.24.0",
+      "language": "en",
+      "packaged_game": "/home/sungmin/Games/Admiral/build/steam-deck/Admiral/game",
+      "scenario": "fleet",
+      "turn": 1,
+      "zoom": 1.0218218218218218,
+      "camera": [
+        15.5,
+        7.381867883940614
+      ],
+      "renderer": "Packaged Tk canvas on isolated Xvfb display",
+      "sha256": "2b45113d0549f7df6ef28b4a1b196b3ffe93a6cfe422eae05307a7d656a208b0",
+      "file": "story-0.24.0-en.png",
+      "capture_source": "/home/sungmin/Games/Admiral/build/website-shots-0.24.0/02-okpo-story-en.png",
+      "webp_sha256": "3a3190d481a5b6c09e89e9876b8bf59ff1f6bfe6bbb52b1a8ff16817bee2af7d",
+      "state_source": "/home/sungmin/Games/Admiral/build/website-shots-0.24.0/02-okpo-story-en.state.json",
+      "state_sha256": "628112755325c184d4cdf5d72ca0632007f833788afb2cb194bd502e22870b76",
+      "staging": "Normal authored deployment, fog and rules. Okpo advanced through legal Auto Play and enemy turns. Only camera, zoom, selection and menu state were framed; no player save used."
+    },
+    {
+      "name": "07-ship-commands-en",
+      "version": "0.24.0",
+      "language": "en",
+      "packaged_game": "/home/sungmin/Games/Admiral/build/steam-deck/Admiral/game",
+      "scenario": "fleet",
+      "turn": 1,
+      "zoom": 0.8592592592592593,
+      "camera": [
+        7.035447211917799,
+        4.876782757131965
+      ],
+      "renderer": "Packaged Tk canvas on isolated Xvfb display",
+      "sha256": "6781be6b24c9f207c9f1ba86e8dab812d73143fbfb6fb2bc822b7063cef9dcad",
+      "file": "commands-0.24.0-en.png",
+      "capture_source": "/home/sungmin/Games/Admiral/build/website-shots-0.24.0/07-ship-commands-en.png",
+      "webp_sha256": "6853a0072de81ad173c7e9498a4101a27e4ffb67241a8b2e4aa6ad7401ee94ee",
+      "state_source": "/home/sungmin/Games/Admiral/build/website-shots-0.24.0/07-ship-commands-en.state.json",
+      "state_sha256": "628112755325c184d4cdf5d72ca0632007f833788afb2cb194bd502e22870b76",
+      "staging": "Normal authored deployment, fog and rules. Okpo advanced through legal Auto Play and enemy turns. Only camera, zoom, selection and menu state were framed; no player save used."
+    },
+    {
+      "name": "06-myeongnyang-turn-1-zoom-0.8-ko",
+      "version": "0.24.0",
+      "language": "ko",
+      "packaged_game": "/home/sungmin/Games/Admiral/build/steam-deck/Admiral/game",
+      "scenario": "myeongnyang",
+      "turn": 1,
+      "zoom": 0.7895895895895896,
+      "camera": [
+        9.664664664664665,
+        13.957997287628361
+      ],
+      "renderer": "Packaged Tk canvas on isolated Xvfb display",
+      "sha256": "19d7842280eaecaaa88eee3d0801c04bb372301c1757f2f05703e1bf1a3ecd9a",
+      "file": "myeongnyang-0.24.0-ko.png",
+      "capture_source": "/home/sungmin/Games/Admiral/build/website-shots-0.24.0/06-myeongnyang-turn-1-zoom-0.8-ko.png",
+      "webp_sha256": "04302285d5682f912e9e6c8599b270a17a175918159142e233dc3a6343809bbe",
+      "state_source": "/home/sungmin/Games/Admiral/build/website-shots-0.24.0/06-myeongnyang-turn-1-zoom-0.8-ko.state.json",
+      "state_sha256": "e2916ad5931f45046bcd9ca540dfa3e109a26eed8638dd4f455f47d761646e2a",
+      "staging": "Normal authored deployment, fog and rules. Okpo advanced through legal Auto Play and enemy turns. Only camera, zoom, selection and menu state were framed; no player save used."
+    },
+    {
+      "name": "03-okpo-wreckage-turn-6-ko",
+      "version": "0.24.0",
+      "language": "ko",
+      "packaged_game": "/home/sungmin/Games/Admiral/build/steam-deck/Admiral/game",
+      "scenario": "fleet",
+      "turn": 6,
+      "zoom": 1.3005005005005006,
+      "camera": [
+        5.785385385385386,
+        8.420964360990418
+      ],
+      "renderer": "Packaged Tk canvas on isolated Xvfb display",
+      "sha256": "660759ae031b870400dd9bf3e9346f2cdad7b754945bc09b884539b91c9062b4",
+      "file": "okpo-0.24.0-ko.png",
+      "capture_source": "/home/sungmin/Games/Admiral/build/website-shots-0.24.0/03-okpo-wreckage-turn-6-ko.png",
+      "webp_sha256": "4f8d6dbec49c3907040be925cbf80712d5d20273be2d4c1ee0aef0f430647191",
+      "state_source": "/home/sungmin/Games/Admiral/build/website-shots-0.24.0/03-okpo-wreckage-turn-6-ko.state.json",
+      "state_sha256": "4a6f7538b2c015a85458b3f9a87377b26fecd28b7a3fa11869cfda52bed8acf3",
+      "staging": "Normal authored deployment, fog and rules. Okpo advanced through legal Auto Play and enemy turns. Only camera, zoom, selection and menu state were framed; no player save used."
+    },
+    {
+      "name": "02-okpo-story-ko",
+      "version": "0.24.0",
+      "language": "ko",
+      "packaged_game": "/home/sungmin/Games/Admiral/build/steam-deck/Admiral/game",
+      "scenario": "fleet",
+      "turn": 1,
+      "zoom": 1.0218218218218218,
+      "camera": [
+        15.5,
+        7.381867883940614
+      ],
+      "renderer": "Packaged Tk canvas on isolated Xvfb display",
+      "sha256": "fe676b386e51194627ff02fffa8990c1f3f5eaedc62331c0c944a6e6cc9ae21a",
+      "file": "story-0.24.0-ko.png",
+      "capture_source": "/home/sungmin/Games/Admiral/build/website-shots-0.24.0/02-okpo-story-ko.png",
+      "webp_sha256": "f1db5164f7a646a2756fc4c174d3d935ea846aca82a89d7f9c3275ceb3a3ae47",
+      "state_source": "/home/sungmin/Games/Admiral/build/website-shots-0.24.0/02-okpo-story-ko.state.json",
+      "state_sha256": "628112755325c184d4cdf5d72ca0632007f833788afb2cb194bd502e22870b76",
+      "staging": "Normal authored deployment, fog and rules. Okpo advanced through legal Auto Play and enemy turns. Only camera, zoom, selection and menu state were framed; no player save used."
+    },
+    {
+      "name": "07-ship-commands-ko",
+      "version": "0.24.0",
+      "language": "ko",
+      "packaged_game": "/home/sungmin/Games/Admiral/build/steam-deck/Admiral/game",
+      "scenario": "fleet",
+      "turn": 1,
+      "zoom": 0.8592592592592593,
+      "camera": [
+        7.035447211917799,
+        4.876782757131965
+      ],
+      "renderer": "Packaged Tk canvas on isolated Xvfb display",
+      "sha256": "695f3149fdf2638822624c71c725128d8427ea11397da01e4135a908b9eadbda",
+      "file": "commands-0.24.0-ko.png",
+      "capture_source": "/home/sungmin/Games/Admiral/build/website-shots-0.24.0/07-ship-commands-ko.png",
+      "webp_sha256": "8878c0f00d606d968e90be858d6632674a9bb2b0dcd61a9cfc89f6008cf47d03",
+      "state_source": "/home/sungmin/Games/Admiral/build/website-shots-0.24.0/07-ship-commands-ko.state.json",
+      "state_sha256": "628112755325c184d4cdf5d72ca0632007f833788afb2cb194bd502e22870b76",
+      "staging": "Normal authored deployment, fog and rules. Okpo advanced through legal Auto Play and enemy turns. Only camera, zoom, selection and menu state were framed; no player save used."
+    },
+    {
+      "name": "06-myeongnyang-turn-1-zoom-0.8-zh_TW",
+      "version": "0.24.0",
+      "language": "zh_TW",
+      "packaged_game": "/home/sungmin/Games/Admiral/build/steam-deck/Admiral/game",
+      "scenario": "myeongnyang",
+      "turn": 1,
+      "zoom": 0.7895895895895896,
+      "camera": [
+        9.664664664664665,
+        13.957997287628361
+      ],
+      "renderer": "Packaged Tk canvas on isolated Xvfb display",
+      "sha256": "635a800833a49d507563ec33411d33a41a911ea3f132ed1d9c631ed484ce34c6",
+      "file": "myeongnyang-0.24.0-zh_TW.png",
+      "capture_source": "/home/sungmin/Games/Admiral/build/website-shots-0.24.0/06-myeongnyang-turn-1-zoom-0.8-zh_TW.png",
+      "webp_sha256": "82c1488b3478998606ca1a2ddff62c3ec0c217259763573f5d5062798eb5b6fe",
+      "state_source": "/home/sungmin/Games/Admiral/build/website-shots-0.24.0/06-myeongnyang-turn-1-zoom-0.8-zh_TW.state.json",
+      "state_sha256": "e2916ad5931f45046bcd9ca540dfa3e109a26eed8638dd4f455f47d761646e2a",
+      "staging": "Normal authored deployment, fog and rules. Okpo advanced through legal Auto Play and enemy turns. Only camera, zoom, selection and menu state were framed; no player save used."
+    },
+    {
+      "name": "03-okpo-wreckage-turn-6-zh_TW",
+      "version": "0.24.0",
+      "language": "zh_TW",
+      "packaged_game": "/home/sungmin/Games/Admiral/build/steam-deck/Admiral/game",
+      "scenario": "fleet",
+      "turn": 6,
+      "zoom": 1.3005005005005006,
+      "camera": [
+        5.785385385385386,
+        8.420964360990418
+      ],
+      "renderer": "Packaged Tk canvas on isolated Xvfb display",
+      "sha256": "e4682e633f9fc8131095afdbfee3fec9708b4bc221c32acc131ccf8d7467eabe",
+      "file": "okpo-0.24.0-zh_TW.png",
+      "capture_source": "/home/sungmin/Games/Admiral/build/website-shots-0.24.0/03-okpo-wreckage-turn-6-zh_TW.png",
+      "webp_sha256": "0bf002045ae59731b2460a0a2b07005835c9e468b21ddb59f6a3861f2da1ad7d",
+      "state_source": "/home/sungmin/Games/Admiral/build/website-shots-0.24.0/03-okpo-wreckage-turn-6-zh_TW.state.json",
+      "state_sha256": "4a6f7538b2c015a85458b3f9a87377b26fecd28b7a3fa11869cfda52bed8acf3",
+      "staging": "Normal authored deployment, fog and rules. Okpo advanced through legal Auto Play and enemy turns. Only camera, zoom, selection and menu state were framed; no player save used."
+    },
+    {
+      "name": "02-okpo-story-zh_TW",
+      "version": "0.24.0",
+      "language": "zh_TW",
+      "packaged_game": "/home/sungmin/Games/Admiral/build/steam-deck/Admiral/game",
+      "scenario": "fleet",
+      "turn": 1,
+      "zoom": 1.0218218218218218,
+      "camera": [
+        15.5,
+        7.381867883940614
+      ],
+      "renderer": "Packaged Tk canvas on isolated Xvfb display",
+      "sha256": "9399a8dec7c7a7d57947f1f58cfd82da4648af0a73c5476a8f7e19a13628a80d",
+      "file": "story-0.24.0-zh_TW.png",
+      "capture_source": "/home/sungmin/Games/Admiral/build/website-shots-0.24.0/02-okpo-story-zh_TW.png",
+      "webp_sha256": "0db62afd3bd9327a663e76550ac2e812d734e8a4c82ea707600beb62f9015867",
+      "state_source": "/home/sungmin/Games/Admiral/build/website-shots-0.24.0/02-okpo-story-zh_TW.state.json",
+      "state_sha256": "628112755325c184d4cdf5d72ca0632007f833788afb2cb194bd502e22870b76",
+      "staging": "Normal authored deployment, fog and rules. Okpo advanced through legal Auto Play and enemy turns. Only camera, zoom, selection and menu state were framed; no player save used."
+    },
+    {
+      "name": "07-ship-commands-zh_TW",
+      "version": "0.24.0",
+      "language": "zh_TW",
+      "packaged_game": "/home/sungmin/Games/Admiral/build/steam-deck/Admiral/game",
+      "scenario": "fleet",
+      "turn": 1,
+      "zoom": 0.8592592592592593,
+      "camera": [
+        7.035447211917799,
+        4.876782757131965
+      ],
+      "renderer": "Packaged Tk canvas on isolated Xvfb display",
+      "sha256": "2aacead93e940da98f4c39f840f4f19e7f277f1b49fab4bfc39c6857bff8b092",
+      "file": "commands-0.24.0-zh_TW.png",
+      "capture_source": "/home/sungmin/Games/Admiral/build/website-shots-0.24.0/07-ship-commands-zh_TW.png",
+      "webp_sha256": "ef6ee634e49053c7030f852956f2e3a1b8c1f7ff59e43e8fd69981c2354b1348",
+      "state_source": "/home/sungmin/Games/Admiral/build/website-shots-0.24.0/07-ship-commands-zh_TW.state.json",
+      "state_sha256": "628112755325c184d4cdf5d72ca0632007f833788afb2cb194bd502e22870b76",
+      "staging": "Normal authored deployment, fog and rules. Okpo advanced through legal Auto Play and enemy turns. Only camera, zoom, selection and menu state were framed; no player save used."
+    },
+    {
+      "name": "06-myeongnyang-turn-1-zoom-0.8-ja",
+      "version": "0.24.0",
+      "language": "ja",
+      "packaged_game": "/home/sungmin/Games/Admiral/build/steam-deck/Admiral/game",
+      "scenario": "myeongnyang",
+      "turn": 1,
+      "zoom": 0.7895895895895896,
+      "camera": [
+        9.664664664664665,
+        13.957997287628361
+      ],
+      "renderer": "Packaged Tk canvas on isolated Xvfb display",
+      "sha256": "dbdc4801776a3fd3af562bedc523bbcc87b2e76046d02d8f8655a233ecaf66d7",
+      "file": "myeongnyang-0.24.0-ja.png",
+      "capture_source": "/home/sungmin/Games/Admiral/build/website-shots-0.24.0/06-myeongnyang-turn-1-zoom-0.8-ja.png",
+      "webp_sha256": "321326e5871e9197c1a90d41043ee3398c47afa1d312a59afdd2e1a9b384c071",
+      "state_source": "/home/sungmin/Games/Admiral/build/website-shots-0.24.0/06-myeongnyang-turn-1-zoom-0.8-ja.state.json",
+      "state_sha256": "e2916ad5931f45046bcd9ca540dfa3e109a26eed8638dd4f455f47d761646e2a",
+      "staging": "Normal authored deployment, fog and rules. Okpo advanced through legal Auto Play and enemy turns. Only camera, zoom, selection and menu state were framed; no player save used."
+    },
+    {
+      "name": "03-okpo-wreckage-turn-6-ja",
+      "version": "0.24.0",
+      "language": "ja",
+      "packaged_game": "/home/sungmin/Games/Admiral/build/steam-deck/Admiral/game",
+      "scenario": "fleet",
+      "turn": 6,
+      "zoom": 1.3005005005005006,
+      "camera": [
+        5.785385385385386,
+        8.420964360990418
+      ],
+      "renderer": "Packaged Tk canvas on isolated Xvfb display",
+      "sha256": "1b930b67a3c57bcfaaf36a61e494e468cbade1216ead3846e438906ab664f46a",
+      "file": "okpo-0.24.0-ja.png",
+      "capture_source": "/home/sungmin/Games/Admiral/build/website-shots-0.24.0/03-okpo-wreckage-turn-6-ja.png",
+      "webp_sha256": "70e969661acac1869390edc708f1d317866dffef0bf2de5787da5ac7db31c691",
+      "state_source": "/home/sungmin/Games/Admiral/build/website-shots-0.24.0/03-okpo-wreckage-turn-6-ja.state.json",
+      "state_sha256": "4a6f7538b2c015a85458b3f9a87377b26fecd28b7a3fa11869cfda52bed8acf3",
+      "staging": "Normal authored deployment, fog and rules. Okpo advanced through legal Auto Play and enemy turns. Only camera, zoom, selection and menu state were framed; no player save used."
+    },
+    {
+      "name": "02-okpo-story-ja",
+      "version": "0.24.0",
+      "language": "ja",
+      "packaged_game": "/home/sungmin/Games/Admiral/build/steam-deck/Admiral/game",
+      "scenario": "fleet",
+      "turn": 1,
+      "zoom": 1.0218218218218218,
+      "camera": [
+        15.5,
+        7.381867883940614
+      ],
+      "renderer": "Packaged Tk canvas on isolated Xvfb display",
+      "sha256": "85ea222e8216b965ff1b5adf15a66de6ebfe1637bbb05f575f84130203f2f0bd",
+      "file": "story-0.24.0-ja.png",
+      "capture_source": "/home/sungmin/Games/Admiral/build/website-shots-0.24.0/02-okpo-story-ja.png",
+      "webp_sha256": "28ba378145f9d359e3858fd4c953ec02cc75e4f24a1b1bb8f77d2d7e0418f7fd",
+      "state_source": "/home/sungmin/Games/Admiral/build/website-shots-0.24.0/02-okpo-story-ja.state.json",
+      "state_sha256": "628112755325c184d4cdf5d72ca0632007f833788afb2cb194bd502e22870b76",
+      "staging": "Normal authored deployment, fog and rules. Okpo advanced through legal Auto Play and enemy turns. Only camera, zoom, selection and menu state were framed; no player save used."
+    },
+    {
+      "name": "07-ship-commands-ja",
+      "version": "0.24.0",
+      "language": "ja",
+      "packaged_game": "/home/sungmin/Games/Admiral/build/steam-deck/Admiral/game",
+      "scenario": "fleet",
+      "turn": 1,
+      "zoom": 0.8592592592592593,
+      "camera": [
+        7.035447211917799,
+        4.876782757131965
+      ],
+      "renderer": "Packaged Tk canvas on isolated Xvfb display",
+      "sha256": "a84d62bed83c06e29417789be5bb4553a575cf79feeb8efda461986ec7b4417d",
+      "file": "commands-0.24.0-ja.png",
+      "capture_source": "/home/sungmin/Games/Admiral/build/website-shots-0.24.0/07-ship-commands-ja.png",
+      "webp_sha256": "0a95082c2e5adbbe1dded96ff296faef492fed9ce4ed6f41ab8811c814dfdfb7",
+      "state_source": "/home/sungmin/Games/Admiral/build/website-shots-0.24.0/07-ship-commands-ja.state.json",
+      "state_sha256": "628112755325c184d4cdf5d72ca0632007f833788afb2cb194bd502e22870b76",
+      "staging": "Normal authored deployment, fog and rules. Okpo advanced through legal Auto Play and enemy turns. Only camera, zoom, selection and menu state were framed; no player save used."
+    }
+  ]
+}
